@@ -228,7 +228,8 @@ figure img.photo + svg{display:none !important}
  .controls{gap:8px;padding:8px 14px;flex-wrap:nowrap;align-items:center}
  .ctl label{display:none}
  .ctl select{font-size:14px;padding:7px 26px 7px 10px}
- .listen-big{padding:8px 12px;font-size:14px;white-space:nowrap}
+ .listen-big{padding:8px 12px;font-size:14px;white-space:nowrap;flex:none}
+ .controls .spacer{display:none}
  .tool{flex:1;min-width:0;padding:8px 2px}
  .tools{flex-wrap:nowrap;gap:2px}
  .metas span{padding-right:10px;margin-right:10px}
@@ -278,11 +279,13 @@ figure img.photo + svg{display:none !important}
     <select id="lv"><option value="0">Level 1・單字量 2000</option><option value="1">Level 2・單字量 4500</option><option value="2">Level 3・單字量 7000+</option></select></div>
   <div class="ctl"><label for="rate">朗讀速度</label>
     <select id="rate"><option value="0.7">0.7x 慢速</option><option value="0.85" selected>0.85x 稍慢</option><option value="1">1x 正常</option></select></div>
+  <button class="listen-big" id="listenBig">🎧 <span>朗讀全文</span></button>
   <div class="spacer"></div>
   <button class="wb-big" id="wbBig">📒 <span>單字本</span></button>
-  <button class="listen-big" id="listenBig">🎧 <span>朗讀全文</span></button>
 </div>
 
+<script>/* 手機版：選單文字縮短，讓「朗讀全文」按鈕完整顯示在速度旁邊 */
+if(matchMedia("(max-width:600px)").matches){document.querySelectorAll("#lv option").forEach((o,i)=>o.textContent="Level "+(i+1));document.querySelectorAll("#rate option").forEach(o=>o.textContent=o.value+"x");}</script>
 <div class="layout">
   <article class="article">
     <div class="crumb"><a href="reading.html">閱讀館</a>　›　<span id="aCat"></span></div>
