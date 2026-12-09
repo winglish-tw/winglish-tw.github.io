@@ -52,6 +52,7 @@ details.tr p{text-indent:0;color:var(--ink-soft);font-size:15px}
 table.tb{border-collapse:collapse;width:100%;margin:6px 0;font-size:16px}
 .tb th,.tb td{border:1px solid var(--mist);padding:8px 10px;text-align:left;vertical-align:top}
 .tb th{background:var(--paper)}
+.q .tb{font-size:15px}.q .tb th,.q .tb td{padding:6px 7px}.q .tb .in{width:100%;max-width:7.5em;box-sizing:border-box;display:block;margin-top:4px}
 .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .b{font:inherit;font-weight:700;font-size:15px;padding:7px 16px;border-radius:999px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
 .b.main{background:var(--ink);color:#fff}
@@ -215,17 +216,17 @@ const SETS=[{
   title:"Why Can't We Stop Yawning?",
   img:IMG_CLASS, imgCap:"",
   p:[
-"Have you ever noticed that when one person yawns in a quiet classroom, others soon start to do the same? This is known as contagious yawning. It is so powerful that some people begin to yawn just by hearing a yawn, or even by reading about one. If you feel a yawn coming as you read this, you are not alone. Even looking at a photo of a yawning face can be enough to start one.",
-"Yawning itself starts very early in life; babies yawn even before they are born. Catching a yawn from someone else, however, is a skill that develops much later. Most children do not respond to other people's yawns until they are about four or five years old. Ultrasound scans have shown babies yawning in the womb only about three months into pregnancy.",
+"Have you ever noticed that when one person yawns in a quiet classroom, others soon start to do the same? This is known as contagious yawning. It is so powerful that some people begin to yawn just by hearing a yawn, or even by reading about one. If you feel a yawn coming as you read this, you are not alone. Even looking at a photo of a yawning face can be enough to start one. An average yawn lasts about six seconds.",
+"Yawning itself starts very early in life; babies yawn even before they are born. In fact, ultrasound scans have shown babies yawning in the womb only about three months into pregnancy. Catching a yawn from someone else, however, is a skill that develops much later. Most children do not respond to other people's yawns until they are about four or five years old.",
 "Why do we catch yawns? One popular explanation is empathy, the ability to understand and share the feelings of others. Studies have found that people are more likely to catch yawns from family members and close friends than from strangers. In one study, people caught yawns most often from family members, then from friends, then from people they knew only a little, and least of all from strangers. Chimpanzees show a similar pattern, and some dogs even yawn after watching their owners yawn.",
-"Not all scientists agree, though. One large study found that age predicted contagious yawning better than empathy did: the older the participants were, the less likely they were to catch yawns. Another group of researchers believes yawning helps cool the brain. In one experiment, people who held a cold pack against their foreheads yawned much less while watching videos of others yawning than those who held a warm one. Supporters of this idea also point out that people tend to yawn more in mild weather than on very hot days, when the warm air cannot cool the brain. The chart below shows the results.",
+"Not all scientists agree, though. One large study found that age predicted contagious yawning better than empathy did: the older the participants were, the less likely they were to catch yawns. Another group of researchers believes yawning helps cool the brain. In one experiment, people who held a cold pack against their foreheads yawned much less while watching videos of others yawning than those who held a warm one. Supporters of this idea also point out that people tend to yawn more in mild weather than on very hot days, when the warm air cannot cool the brain. Yawning may also help us stay alert: Olympic athletes and parachute jumpers, for example, have been seen yawning right before they compete or jump. The chart below shows the results.",
 "Scientists are still trying to get to the bottom of this everyday mystery. For now, one thing is certain: a single yawn can travel around a room faster than you might expect."],
   chartAfter:3, chart:CHART,
   tr:[
-"你有沒有注意過，安靜的教室裡只要有一個人打哈欠，其他人很快也跟著打？這叫做「傳染性哈欠」。它的力量大到有些人光是聽到別人打哈欠，甚至只是讀到跟哈欠有關的文字，就會開始打哈欠。如果你讀到這裡也想打哈欠，你並不孤單。光是看到一張有人打哈欠的照片，就可能讓你跟著打。",
-"打哈欠這件事在人生很早就開始了，嬰兒在出生前就會打哈欠。不過，被別人的哈欠傳染是很晚才發展出來的能力。大多數孩子要到四、五歲左右，才會對別人的哈欠有反應。超音波影像甚至拍到，懷孕才大約三個月，肚子裡的寶寶就會打哈欠。",
+"你有沒有注意過，安靜的教室裡只要有一個人打哈欠，其他人很快也跟著打？這叫做「傳染性哈欠」。它的力量大到有些人光是聽到別人打哈欠，甚至只是讀到跟哈欠有關的文字，就會開始打哈欠。如果你讀到這裡也想打哈欠，你並不孤單。光是看到一張有人打哈欠的照片，就可能讓你跟著打。一個哈欠平均大約持續六秒鐘。",
+"打哈欠這件事在人生很早就開始了，嬰兒在出生前就會打哈欠。事實上，超音波影像拍到，懷孕才大約三個月，肚子裡的寶寶就會打哈欠。不過，被別人的哈欠傳染是很晚才發展出來的能力。大多數孩子要到四、五歲左右，才會對別人的哈欠有反應。",
 "我們為什麼會被哈欠傳染？一個常見的解釋是同理心，也就是理解並感受他人情緒的能力。研究發現，人比較容易被家人和好朋友的哈欠傳染，被陌生人傳染的機會比較小。一項研究發現，人最常被家人的哈欠傳染，其次是朋友，再來是不太熟的人，最不容易被陌生人傳染。黑猩猩也有類似的情形，有些狗甚至看到主人打哈欠後也會跟著打。",
-"不過，並不是所有科學家都同意。一項大型研究發現，年齡比同理心更能預測一個人會不會被哈欠傳染：受試者年紀越大，越不容易被傳染。另一群研究者則認為，打哈欠能幫助大腦降溫。在一項實驗中，受試者觀看別人打哈欠的影片時，額頭敷著冷敷袋的人，打哈欠的次數比敷溫熱敷袋的人少得多。支持這個說法的人也指出，人在氣候溫和的時候比在大熱天更常打哈欠，因為熱空氣沒辦法幫大腦降溫。下方的圖表顯示了實驗結果。",
+"不過，並不是所有科學家都同意。一項大型研究發現，年齡比同理心更能預測一個人會不會被哈欠傳染：受試者年紀越大，越不容易被傳染。另一群研究者則認為，打哈欠能幫助大腦降溫。在一項實驗中，受試者觀看別人打哈欠的影片時，額頭敷著冷敷袋的人，打哈欠的次數比敷溫熱敷袋的人少得多。支持這個說法的人也指出，人在氣候溫和的時候比在大熱天更常打哈欠，因為熱空氣沒辦法幫大腦降溫。打哈欠也可能幫助我們保持清醒：例如有人看過奧運選手和跳傘員在比賽或跳傘前一刻打哈欠。下方的圖表顯示了實驗結果。",
 "科學家仍在努力查出這個日常生活謎題的真正原因。不過，目前可以確定的是：一個哈欠在房間裡傳開的速度，可能比你想像的還快。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
@@ -236,8 +237,8 @@ const SETS=[{
     s:"{A} = to find out the real cause of something",
     blanks:{A:{ans:["get to the bottom of", "to get to the bottom of"],src:"-",hint:"第 5 段講科學家還在努力「查出原因」，找一個跟 bottom（底部）有關的片語。",k:"第 5 段 Scientists are still trying to get to the bottom of this everyday mystery。字面是「到達……的底部」，真正的意思是「查個水落石出、找出真正的原因」，就像把一件事挖到最底層才看得到真相。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Babies begin to catch yawns soon after they are born.","People catch yawns from close friends more easily than from strangers.","Contagious yawning has been observed only in humans.","Older people tend to catch yawns less often than younger people.","Holding something warm against the forehead stops people from yawning."],
-    a:[1,3],why:["錯。第 2 段：嬰兒出生前就會打哈欠，但要到四、五歲左右才會被傳染。","對。第 3 段：比較容易被家人和好朋友傳染。","錯。第 3 段提到黑猩猩和狗也會。","對。第 4 段：年紀越大，越不容易被傳染。","錯。實驗用的溫敷組反而打比較多哈欠，冷敷組才比較少。"]},
+    opts:["People catch yawns from close friends more easily than from strangers.", "Babies begin to catch yawns soon after they are born.", "Contagious yawning has been observed only in humans.", "Holding something warm against the forehead stops people from yawning.", "Older people tend to catch yawns less often than younger people."],
+    a:[0, 4],why:["對。第 3 段：比較容易被家人和好朋友傳染。", "錯。第 2 段：嬰兒出生前就會打哈欠，但要到四、五歲左右才會被傳染。", "錯。第 3 段提到黑猩猩和狗也會。", "錯。實驗用的溫敷組反而打比較多哈欠，冷敷組才比較少。", "對。第 4 段：年紀越大，越不容易被傳染。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following statements is supported by the chart?",
     opts:["Most people in the warm-pack group caught a yawn.","Fewer than one in ten people in the cold-pack group caught a yawn.","People who watched more videos yawned more often.","Older participants caught fewer yawns than younger ones."],
     a:1,why:["錯。溫敷組只有 41%，不到一半，不能說 most（大多數）。","對。冷敷組是 9%，不到十分之一。","錯。圖表沒有比較看幾部影片。","錯。這是第 4 段文字提到的另一項研究，圖表裡沒有年齡的資料。這種「文章有寫、圖表沒有」的選項是常見陷阱。"]},
@@ -296,16 +297,16 @@ SETS.push({
   img:"",
   p:[
 "Chopping an onion is one of the few kitchen tasks that can bring tears to almost anyone's eyes. The cook is not sad, of course. The tears are the result of a clever chemical defense that onions developed to protect themselves from hungry animals. Chopping onions can make even the toughest cook turn on the waterworks. Interestingly, garlic, a close relative of the onion, does not have the same effect, because it produces a different chemical when it is cut.",
-"An onion is made up of countless tiny cells. As long as the onion stays whole, two kinds of chemicals are stored separately inside these cells. When a knife breaks the cells open, the chemicals mix and quickly form a new substance. This substance rises into the air as a gas.",
+"An onion is made up of countless tiny cells. As long as the onion stays whole, two kinds of chemicals are stored separately inside these cells. When a knife breaks the cells open, the chemicals mix and quickly form a new substance. This substance rises into the air as a gas. People have grown onions for at least 5,000 years, and the ancient Egyptians even placed them in the tombs of their kings.",
 "When the gas reaches our eyes, it irritates the nerves on their surface. The brain responds by telling the eyes to produce tears to wash the irritant away. The whole process takes only about thirty seconds, which is why the tears seem to arrive almost as soon as we start cutting. People who wear contact lenses sometimes cry less, because the lenses cover part of the eye's surface. The diagram below shows the process.",
-"Fortunately, there are ways to fight back. Putting an onion in the refrigerator for half an hour before cutting slows down the chemical reaction, so less gas is produced. A sharp knife also helps, because it crushes fewer cells than a dull one. Cooks can also work near an open window or a fan, which carries the gas away before it reaches their eyes. Some home cooks even wear swimming goggles while they chop, which may look silly but works very well. Another trick is to cut the root end last, since it holds more of the tear-causing chemicals than the rest of the onion.",
+"Fortunately, there are ways to fight back. Putting an onion in the refrigerator for half an hour before cutting slows down the chemical reaction, so less gas is produced. A sharp knife also helps, because it crushes fewer cells than a dull one. Cooks can also work near an open window or a fan, which carries the gas away before it reaches their eyes. Some home cooks even wear swimming goggles while they chop, which may look silly but works very well. Lighting a candle nearby is another popular idea, although scientists are not sure it really helps. Another trick is to cut the root end last, since it holds more of the tear-causing chemicals than the rest of the onion.",
 "Scientists in Japan have even developed an onion that produces almost no tear-causing gas. Cooking changes the story too: heat breaks the chemicals down, which is why fried onions taste sweet rather than sharp. Still, for most of us, a few tears remain a small price to pay for a tasty meal."],
   chartAfter:2, chart:ONION,
   tr:[
 "切洋蔥是少數幾乎能讓每個人都流淚的廚房工作。當然，下廚的人並不是難過。眼淚其實來自洋蔥演化出來的一種巧妙化學防禦，用來保護自己不被飢餓的動物吃掉。切洋蔥能讓再堅強的廚師都「開水龍頭」大哭。有趣的是，洋蔥的近親大蒜就不會這樣，因為大蒜被切開時產生的是另一種化學物質。",
-"洋蔥由無數個微小的細胞組成。只要洋蔥保持完整，兩種化學物質就會分開存放在這些細胞裡。當刀子把細胞切開，這兩種物質就會混合，很快形成一種新的物質。這種物質會變成氣體飄到空氣中。",
+"洋蔥由無數個微小的細胞組成。只要洋蔥保持完整，兩種化學物質就會分開存放在這些細胞裡。當刀子把細胞切開，這兩種物質就會混合，很快形成一種新的物質。這種物質會變成氣體飄到空氣中。人類種洋蔥至少已經有五千年了，古埃及人甚至會把洋蔥放進國王的墳墓裡。",
 "氣體碰到眼睛時，會刺激眼睛表面的神經。大腦的反應是讓眼睛分泌淚水，把刺激物沖掉。整個過程只要大約三十秒，所以我們幾乎一開始切，眼淚就跟著來了。戴隱形眼鏡的人有時候比較不會流淚，因為鏡片蓋住了眼睛表面的一部分。下方的圖說明了這個過程。",
-"幸好還是有辦法對付它。切之前先把洋蔥放進冰箱半小時，可以減緩化學反應，產生的氣體就會變少。鋒利的刀子也有幫助，因為它壓碎的細胞比鈍刀少。下廚的人也可以在打開的窗戶或電扇旁邊切，讓氣體在碰到眼睛前就被吹走。有些人在家切洋蔥時甚至會戴上泳鏡，看起來也許有點好笑，但效果非常好。另一個小技巧是最後才切根部，因為根部含有的催淚物質比洋蔥其他部分多。",
+"幸好還是有辦法對付它。切之前先把洋蔥放進冰箱半小時，可以減緩化學反應，產生的氣體就會變少。鋒利的刀子也有幫助，因為它壓碎的細胞比鈍刀少。下廚的人也可以在打開的窗戶或電扇旁邊切，讓氣體在碰到眼睛前就被吹走。有些人在家切洋蔥時甚至會戴上泳鏡，看起來也許有點好笑，但效果非常好。在旁邊點一根蠟燭也是很常見的方法，不過科學家不確定它是不是真的有用。另一個小技巧是最後才切根部，因為根部含有的催淚物質比洋蔥其他部分多。",
 "日本的科學家甚至研發出一種幾乎不會產生催淚氣體的洋蔥。煮過之後情況也不一樣：高溫會分解這些化學物質，所以炒過的洋蔥吃起來是甜的，而不是嗆辣的。不過對大多數人來說，為了一頓美味的餐點流幾滴眼淚，代價還算小。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
@@ -316,8 +317,8 @@ SETS.push({
     s:"{A} = to start crying",
     blanks:{A:{ans:["turn on the waterworks", "the waterworks"],src:"-",hint:"第 1 段講切洋蔥會讓廚師「哭」，找一個跟 water（水）有關的片語。",k:"第 1 段 make even the toughest cook turn on the waterworks。waterworks 原本是「自來水廠、噴水設施」，字面是「打開自來水」，口語引申為「開始哭、淚水直流」，很像眼淚像水龍頭一樣流出來。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Onions make people cry because their smell makes people feel sad.","The two chemicals in an onion stay apart until its cells are broken.","A dull knife produces less tear-causing gas than a sharp one.","A cold onion releases less gas than one at room temperature.","Scientists have not yet found a way to grow a tearless onion."],
-    a:[1,3],why:["錯。第 1 段：切洋蔥的人並不是難過，流淚是化學反應造成的。","對。第 2 段：洋蔥完整時，兩種化學物質分開存放。","錯。第 4 段：鋒利的刀壓碎的細胞比較少，鈍刀反而產生比較多氣體。","對。第 4 段：冰過的洋蔥化學反應變慢，氣體比較少。","錯。第 5 段：日本科學家已經研發出幾乎不會讓人流淚的洋蔥。"]},
+    opts:["Onions make people cry because their smell makes people feel sad.", "A dull knife produces less tear-causing gas than a sharp one.", "The two chemicals in an onion stay apart until its cells are broken.", "A cold onion releases less gas than one at room temperature.", "Scientists have not yet found a way to grow a tearless onion."],
+    a:[2, 3],why:["錯。第 1 段：切洋蔥的人並不是難過，流淚是化學反應造成的。", "錯。第 4 段：鋒利的刀壓碎的細胞比較少，鈍刀反而產生比較多氣體。", "對。第 2 段：洋蔥完整時，兩種化學物質分開存放。", "對。第 4 段：冰過的洋蔥化學反應變慢，氣體比較少。", "錯。第 5 段：日本科學家已經研發出幾乎不會讓人流淚的洋蔥。"]},
    {type:"single",n:4,pts:"2 分",q:"According to the diagram, what happens right before the substance rises as a gas?",
     opts:["The eyes produce tears.","The two chemicals mix and form a new substance.","The onion is put in the refrigerator.","The brain tells the eyes to wash the irritant away."],
     a:1,why:["錯。流淚是第 ④ 步，在氣體上升之後。","對。第 ② 步「兩種化學物質混合」，接著才是第 ③ 步氣體上升。","錯。圖裡沒有冰箱，這是第 4 段的小技巧。","錯。大腦下指令是第 3 段文字的內容，圖裡沒有畫出來。這種「文章有寫、圖沒有」的選項是常見陷阱。"]},
@@ -330,18 +331,18 @@ SETS.push({
   title:"Born Grey, Grown Pink",
   img:"",
   p:[
-"With their long legs and bright pink feathers, flamingos are among the most recognizable birds in the world. Surprisingly, these birds are not born pink. Baby flamingos have grey or white feathers, and they slowly change color as they grow. Even their name refers to their color: it comes from old Spanish and Portuguese words meaning \"flame-colored.\"",
+"With their long legs and bright pink feathers, flamingos are among the most recognizable birds in the world. Surprisingly, these birds are not born pink. Baby flamingos have grey or white feathers, and they slowly change color as they grow. Even their name refers to their color: it comes from old Spanish and Portuguese words meaning \"flame-colored.\" A group of flamingos even has a colorful name of its own: a flamboyance.",
 "The secret lies in their diet. Flamingos feed on tiny shrimp and algae that contain natural pigments called carotenoids, the same substances that give carrots their orange color. Flamingos also eat in an unusual way: they turn their heads upside down and use their beaks to filter food out of the water. As a flamingo digests its food, these pigments are stored in its feathers, skin, and legs. A flamingo that eats plenty of this food becomes brighter, while one with a poor diet may slowly fade to a pale pink.",
 "It usually takes a young flamingo about three years to develop its full adult color, as the timeline below shows. During its first months, the chick depends heavily on its parents, who feed it a special liquid called \"crop milk.\" A chick's beak is also straight at first; the famous bent beak forms only as the bird grows. Interestingly, both mothers and fathers can produce this milk, which is reddish in color. And if you have ever wondered why flamingos often stand on one leg, studies suggest that this position actually takes less effort than standing on two.",
 "Color also matters when flamingos look for partners. Brighter birds tend to attract mates more easily, since their color shows that they are healthy and well fed. Some flamingos even \"paint\" themselves, rubbing colored oil from a gland near the tail onto their feathers to look brighter during the breeding season. In zoos, keepers add pigments to the birds' food to keep them in the pink; without these pigments, the flamingos would gradually lose their famous color.",
-"Since flamingos can live for decades, a well-fed bird may stay pink for a very long time. In a sense, a flamingo truly is what it eats."],
+"Since flamingos can live for decades, a well-fed bird may stay pink for a very long time. Flamingos also live in huge groups; at some lakes in East Africa, more than a million birds may gather at once, turning the water's edge pink. In a sense, a flamingo truly is what it eats."],
   chartAfter:2, chart:FLAMINGO,
   tr:[
-"紅鶴有長長的腿和鮮豔的粉紅色羽毛，是世界上最容易辨認的鳥類之一。令人意外的是，牠們出生時並不是粉紅色的。紅鶴寶寶的羽毛是灰色或白色，隨著長大才慢慢變色。就連牠們的名字也跟顏色有關：英文 flamingo 來自古西班牙文和葡萄牙文，意思是「火焰色的」。",
+"紅鶴有長長的腿和鮮豔的粉紅色羽毛，是世界上最容易辨認的鳥類之一。令人意外的是，牠們出生時並不是粉紅色的。紅鶴寶寶的羽毛是灰色或白色，隨著長大才慢慢變色。就連牠們的名字也跟顏色有關：英文 flamingo 來自古西班牙文和葡萄牙文，意思是「火焰色的」。一群紅鶴甚至有個很繽紛的專屬名稱：a flamboyance（意思接近「一群華麗耀眼的傢伙」）。",
 "祕密就在牠們的食物裡。紅鶴吃的小蝦和藻類含有一種叫做類胡蘿蔔素的天然色素，紅蘿蔔的橘色也是來自這種物質。紅鶴吃東西的方式也很特別：牠們把頭倒過來，用嘴巴把食物從水裡濾出來。紅鶴消化食物時，這些色素會儲存在羽毛、皮膚和腿上。吃得多的紅鶴顏色會比較鮮豔，飲食不好的紅鶴則可能慢慢褪成淡粉紅色。",
 "一隻小紅鶴通常要花大約三年，才會長出完整的成鳥顏色，如下方的時間軸所示。出生後的頭幾個月，雛鳥非常依賴父母，父母會餵牠一種叫做「嗉囊乳」的特殊液體。雛鳥的嘴巴一開始也是直的，那個出名的彎嘴要等長大才會出現。有趣的是，紅鶴媽媽和爸爸都能分泌這種乳汁，而且它是偏紅色的。如果你曾經好奇紅鶴為什麼常常單腳站立，研究顯示，這個姿勢其實比用兩隻腳站還省力。",
 "顏色在紅鶴找伴侶時也很重要。顏色越鮮豔的紅鶴通常越容易吸引伴侶，因為顏色代表牠們健康、吃得好。有些紅鶴甚至會幫自己「化妝」：在繁殖季節，牠們把尾巴附近腺體分泌的有色油脂抹在羽毛上，讓自己看起來更鮮豔。在動物園裡，保育員會在食物中加入色素，讓紅鶴保持健康漂亮（in the pink）；如果沒有這些色素，紅鶴就會漸漸失去牠們出名的顏色。",
-"紅鶴可以活好幾十年，所以吃得好的紅鶴可以維持粉紅色很久很久。從某個角度來說，紅鶴真的是「吃什麼，就像什麼」。"],
+"紅鶴可以活好幾十年，所以吃得好的紅鶴可以維持粉紅色很久很久。紅鶴也會成群生活；在東非的一些湖泊，一次可能聚集超過一百萬隻，把湖岸染成一片粉紅。從某個角度來說，紅鶴真的是「吃什麼，就像什麼」。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"People can easily {A} flamingos by their long legs and pink feathers, and brighter birds look more {B} to possible mates.",
@@ -351,8 +352,8 @@ SETS.push({
     s:"{A} = in good health",
     blanks:{A:{ans:["in the pink", "keep them in the pink"],src:"-",hint:"第 4 段講動物園保育員在食物裡加色素，讓紅鶴保持「健康」，找一個跟顏色有關的片語。",k:"第 4 段 to keep them in the pink。in the pink 是「身體健康、氣色很好」，因為健康的人臉色紅潤。這裡是雙關：紅鶴吃了色素既健康，也真的保持粉紅色。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Flamingos are already pink when they hatch.","Carotenoids are found in both carrots and the food flamingos eat.","Only mother flamingos can feed their chicks crop milk.","A brightly colored flamingo may find a mate more easily.","Zoo flamingos stay pink even without special food."],
-    a:[1,3],why:["錯。第 1 段：紅鶴寶寶的羽毛是灰色或白色。","對。第 2 段：類胡蘿蔔素就是讓紅蘿蔔變橘色的同一種物質。","錯。第 3 段：媽媽和爸爸都能分泌嗉囊乳。","對。第 4 段：顏色鮮豔的紅鶴比較容易吸引伴侶。","錯。第 4 段：如果不加色素，動物園的紅鶴會漸漸失去粉紅色。"]},
+    opts:["Carotenoids are found in both carrots and the food flamingos eat.", "Flamingos are already pink when they hatch.", "A brightly colored flamingo may find a mate more easily.", "Only mother flamingos can feed their chicks crop milk.", "Zoo flamingos stay pink even without special food."],
+    a:[0, 2],why:["對。第 2 段：類胡蘿蔔素就是讓紅蘿蔔變橘色的同一種物質。", "錯。第 1 段：紅鶴寶寶的羽毛是灰色或白色。", "對。第 4 段：顏色鮮豔的紅鶴比較容易吸引伴侶。", "錯。第 3 段：媽媽和爸爸都能分泌嗉囊乳。", "錯。第 4 段：如果不加色素，動物園的紅鶴會漸漸失去粉紅色。"]},
    {type:"single",n:4,pts:"2 分",q:"According to the timeline, which of the following is true?",
     opts:["Young flamingos become fully pink within their first year.","A two-year-old flamingo usually has pale pink feathers.","Flamingos start to lose their color after age three.","Flamingos that eat more shrimp turn pink faster."],
     a:1,why:["錯。時間軸顯示要到大約三歲才是完整的粉紅色。","對。時間軸上 1～2 歲是淡粉紅色。","錯。時間軸沒有提到三歲以後會褪色。","錯。這跟第 2 段的內容有關，但時間軸沒有比較吃多少蝦子。這種「文章有提到、圖沒有」的選項是常見陷阱。"]},
@@ -396,16 +397,16 @@ SETS.push({
   title:"The Accidental Success of Bubble Wrap",img:"",
   p:[
 "Few people can resist popping bubble wrap. Yet the plastic sheet that now protects packages around the world was never meant for shipping at all. In fact, its inventors first imagined it as something to decorate people's homes.",
-"In 1957, two American engineers, Alfred Fielding and Marc Chavannes, sealed two shower curtains together, trapping air bubbles between them. They hoped to sell the result as a new kind of textured wallpaper. Unfortunately, few customers were interested in covering their walls with plastic. Today, it may seem strange that anyone would want plastic bubbles on their living room walls. The two men had made it in a garage in New Jersey.",
-"Refusing to give up, the inventors tried selling their product as insulation for greenhouses. That idea failed too, so the inventors went back to the drawing board. Then, in 1960, they started a company called Sealed Air and soon found the customer they needed. IBM had just launched a new computer and was looking for a way to protect it during shipping. The computer was the IBM 1401, one of the company's first popular business computers, and the bubbles worked perfectly. Within a few years, Sealed Air had grown into a successful company. The timeline below shows how the product found its purpose.",
-"Since then, bubble wrap has protected everything from glasses to electronics. It has also become a popular stress reliever; many people find popping the bubbles strangely calming. In the 1990s, an American researcher even reported that people felt calmer after popping the bubbles for a few minutes. Some newer versions are even designed not to pop, so that the bubbles stay full of air and keep protecting items for longer. There is even a Bubble Wrap Appreciation Day, held on the last Monday of January.",
+"In 1957, two American engineers, Alfred Fielding and Marc Chavannes, sealed two shower curtains together in a garage in New Jersey, trapping air bubbles between them. They hoped to sell the result as a new kind of textured wallpaper. Unfortunately, few customers were interested in covering their walls with plastic. Today, it may seem strange that anyone would want plastic bubbles on their living room walls.",
+"Refusing to give up, the inventors tried selling their product as insulation for greenhouses. That idea failed too, so the inventors went back to the drawing board. Then, in 1960, they started a company called Sealed Air and soon found the customer they needed. IBM had just launched a new computer and was looking for a way to protect it during shipping. The computer was the IBM 1401, one of the company's first popular business computers, and the bubbles worked perfectly. IBM's order was a turning point: suddenly, companies that shipped delicate products had a light and cheap way to keep them safe. Within a few years, Sealed Air had grown into a successful company. The timeline below shows how the product found its purpose.",
+"Since then, bubble wrap has protected everything from glasses to electronics. It has also become a popular stress reliever; many people find popping the bubbles strangely calming. In the 1990s, an American researcher even reported that people felt calmer after popping the bubbles for a few minutes. Some newer versions are even designed not to pop, so that the bubbles stay full of air and keep protecting items for longer. There is even a Bubble Wrap Appreciation Day, held on the last Monday of January. The holiday began in 2001, when a radio station in the US state of Indiana received a delivery wrapped in bubble wrap and the staff could not stop popping it on the air.",
 "The story of bubble wrap shows that a failed idea can still become a great success if it finds the right use. So the next time you open a package, remember that the bubbles inside were once meant to hang on someone's wall."],
   chartAfter:2,chart:BUBBLE,
   tr:[
 "很少人能忍住不去戳氣泡紙。然而，這種如今在世界各地保護包裹的塑膠片，當初根本不是為了運送東西而發明的。事實上，發明人一開始想像的是一種裝飾居家的東西。",
-"1957 年，兩位美國工程師 Alfred Fielding 和 Marc Chavannes 把兩片浴簾黏在一起，中間封住了一個個空氣泡泡。他們希望把這個成品當成一種新的立體壁紙來賣。可惜的是，沒什麼顧客想用塑膠來貼牆壁。現在看來，竟然有人想在客廳牆上貼滿塑膠泡泡，好像有點奇怪。這兩個人是在美國紐澤西州的一間車庫裡做出它的。",
-"兩人不肯放棄，又試著把產品當作溫室的隔熱材料來賣，結果也失敗了，兩人只好重新開始構思。後來在 1960 年，他們成立了一家叫做 Sealed Air 的公司，很快就找到了需要的客戶。IBM 當時剛推出一台新電腦，正在找方法在運送時保護它。那台電腦就是 IBM 1401，是這家公司最早熱賣的商用電腦之一，而這些氣泡的效果好極了。短短幾年內，Sealed Air 就成長為一家成功的公司。下方的時間軸顯示這項產品如何找到它的用途。",
-"從那時起，氣泡紙保護過的東西從玻璃杯到電子產品都有。它也成了很受歡迎的紓壓小物，很多人覺得戳泡泡有種說不出的療癒感。1990 年代，一位美國研究者甚至發表報告指出，人們戳了幾分鐘泡泡之後，心情會比較平靜。有些新款的氣泡紙甚至設計成戳不破，讓泡泡一直保持充滿空氣，保護物品更久。甚至還有一個「氣泡紙感謝日」，訂在每年一月的最後一個星期一。",
+"1957 年，兩位美國工程師 Alfred Fielding 和 Marc Chavannes 在紐澤西州的一間車庫裡把兩片浴簾黏在一起，中間封住了一個個空氣泡泡。他們希望把這個成品當成一種新的立體壁紙來賣。可惜的是，沒什麼顧客想用塑膠來貼牆壁。現在看來，竟然有人想在客廳牆上貼滿塑膠泡泡，好像有點奇怪。",
+"兩人不肯放棄，又試著把產品當作溫室的隔熱材料來賣，結果也失敗了，兩人只好重新開始構思。後來在 1960 年，他們成立了一家叫做 Sealed Air 的公司，很快就找到了需要的客戶。IBM 當時剛推出一台新電腦，正在找方法在運送時保護它。那台電腦就是 IBM 1401，是這家公司最早熱賣的商用電腦之一，而這些氣泡的效果好極了。IBM 的訂單是一個轉捩點：寄送易碎產品的公司，突然有了又輕又便宜的方法來保護商品。短短幾年內，Sealed Air 就成長為一家成功的公司。下方的時間軸顯示這項產品如何找到它的用途。",
+"從那時起，氣泡紙保護過的東西從玻璃杯到電子產品都有。它也成了很受歡迎的紓壓小物，很多人覺得戳泡泡有種說不出的療癒感。1990 年代，一位美國研究者甚至發表報告指出，人們戳了幾分鐘泡泡之後，心情會比較平靜。有些新款的氣泡紙甚至設計成戳不破，讓泡泡一直保持充滿空氣，保護物品更久。甚至還有一個「氣泡紙感謝日」，訂在每年一月的最後一個星期一。這個節日起源於 2001 年：美國印第安納州的一家廣播電台收到一批用氣泡紙包裝的貨物，工作人員在節目中忍不住一直戳泡泡。",
 "氣泡紙的故事告訴我們：一個失敗的點子，只要找到對的用途，還是可以大大成功。所以下次你拆包裹的時候，記得裡面那些泡泡，當初可是要掛在別人家牆上的。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
@@ -416,8 +417,8 @@ SETS.push({
     s:"{A} = to start planning again after an idea has failed",
     blanks:{A:{ans:["back to the drawing board", "went back to the drawing board", "go back to the drawing board"],src:"-",hint:"第 3 段講溫室的點子也失敗之後，兩人怎麼做？找一個跟 drawing（畫圖）有關的片語。",k:"第 3 段 so the inventors went back to the drawing board。drawing board 是「繪圖板」，設計師畫設計圖用的。go back to the drawing board 字面是「回到繪圖板前」，真正的意思是「計畫失敗了，重新來過、從頭構思」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Bubble wrap was first designed to protect packages.","The inventors first hoped people would put bubble wrap on their walls.","Selling bubble wrap for greenhouses was a great success.","IBM used bubble wrap to protect a new computer during shipping.","Bubble Wrap Appreciation Day is held at the end of the year."],
-    a:[1,3],why:["錯。第 1 段：它當初根本不是為了運送東西而發明的。","對。第 2 段：他們想把它當成立體壁紙來賣。","錯。第 3 段：溫室的點子也失敗了。","對。第 3 段：IBM 用它在運送時保護新電腦。","錯。第 4 段：是在一月的最後一個星期一，在年初不是年底。"]},
+    opts:["Bubble wrap was first designed to protect packages.", "The inventors first hoped people would put bubble wrap on their walls.", "Selling bubble wrap for greenhouses was a great success.", "Bubble Wrap Appreciation Day is held at the end of the year.", "IBM used bubble wrap to protect a new computer during shipping."],
+    a:[1, 4],why:["錯。第 1 段：它當初根本不是為了運送東西而發明的。", "對。第 2 段：他們想把它當成立體壁紙來賣。", "錯。第 3 段：溫室的點子也失敗了。", "錯。第 4 段：是在一月的最後一個星期一，在年初不是年底。", "對。第 3 段：IBM 用它在運送時保護新電腦。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the timeline?",
     opts:["The company Sealed Air was founded before the wallpaper idea.","Bubble wrap was used for greenhouses after IBM started using it.","The inventors tried the greenhouse idea before starting their company.","Many people find popping bubble wrap calming."],
     a:2,why:["錯。壁紙是 1957 年，公司是 1960 年才成立。","錯。溫室是 1950 年代末，IBM 是 1960 年代初，順序相反。","對。時間軸上溫室在 1950 年代末，公司在 1960 年成立。","錯。這是第 4 段文字的內容，時間軸上沒有。這種「文章有寫、圖沒有」的選項是常見陷阱。"]},
@@ -432,15 +433,15 @@ SETS.push({
 "Many people believe that it takes 21 days to form a new habit. This popular idea has appeared in countless self-help books, but scientists say the truth is more complicated. The number seems to come from a 1960s book by a plastic surgeon named Maxwell Maltz, who noticed that his patients needed about three weeks to get used to their new faces. Even today, many apps and online challenges promise to change your life in just three weeks.",
 "In a well-known study from University College London, 96 volunteers each chose a new daily behavior, such as drinking a glass of water at lunch or going for a run before dinner. Others chose to eat a piece of fruit at lunch or to do fifty sit-ups after their morning coffee. Every day, they reported how automatic the behavior felt, that is, how easily they could do it without thinking. The study lasted 84 days, and the researchers then used the reports to estimate how long each behavior took to become automatic.",
 "On average, it took 66 days for a new behavior to become automatic. However, the time varied greatly from person to person, from as few as 18 days to as many as 254. The type of habit also mattered. Simple actions, like drinking water, became automatic much faster than harder ones, like daily exercise. In other words, the popular 21-day rule is far too simple. The chart below gives an example.",
-"The study also brought some good news. Missing a day now and then did not seriously affect the process. What counted most was repeating the behavior in the same situation, such as at the same time or in the same place each day. Linking a new habit to something you already do every day, such as brushing your teeth, can also help it stick.",
-"So if your new habit still feels hard after three weeks, don't throw in the towel. You may simply need more time. Building a habit is more like a marathon than a short race. Patience, not perfection, is the key."],
+"The study also brought some good news. Missing a day now and then did not seriously affect the process. What counted most was repeating the behavior in the same situation, such as at the same time or in the same place each day. Linking a new habit to something you already do every day, such as brushing your teeth, can also help it stick. Researchers call this kind of link a cue: the old habit acts like a reminder for the new one.",
+"Scientists also point out that bad habits form in exactly the same way, which is why scrolling on a phone before bed can be so hard to stop. So if your new habit still feels hard after three weeks, don't throw in the towel. You may simply need more time. Building a habit is more like a marathon than a short race. Patience, not perfection, is the key."],
   chartAfter:2,chart:HABIT,
   tr:[
 "很多人相信，養成一個新習慣需要 21 天。這個說法出現在無數本勵志書裡，但科學家說，真相比這複雜得多。這個數字似乎來自 1960 年代一位整形外科醫生麥斯威爾．馬爾茲寫的書，他發現病人大約需要三週才能習慣自己的新臉孔。即使到了今天，還是有很多 App 和網路挑戰標榜「三週改變你的人生」。",
 "在倫敦大學學院一項著名的研究中，96 位志願者各自選了一個新的每日行為，例如午餐時喝一杯水，或晚餐前去跑步。也有人選擇午餐時吃一份水果，或喝完早上的咖啡後做五十下仰臥起坐。他們每天回報這個行為感覺有多「自動」，也就是不用想就能做到的程度。這項研究進行了 84 天，研究人員再用這些回報資料，推算每個行為要多久才會變成自動的。",
 "平均來說，一個新行為要 66 天才會變成自動的。不過，每個人花的時間差很多，最少只要 18 天，最多要 254 天。習慣的種類也有影響。像喝水這種簡單的動作，比每天運動這種比較難的事，更快變成自動。換句話說，大家常說的「21 天法則」太過簡單了。下方的圖表舉了一個例子。",
-"這項研究也帶來一些好消息。偶爾漏掉一天，並不會嚴重影響習慣的養成。最重要的是在同樣的情境下重複這個行為，例如每天在同一個時間或同一個地點做。把新習慣跟一件你每天本來就會做的事連在一起，例如刷牙，也能幫助習慣固定下來。",
-"所以，如果你的新習慣過了三週還是覺得很難，不要輕易認輸。你可能只是需要更多時間。養成習慣比較像跑馬拉松，而不是短跑。關鍵在於耐心，而不是完美。"],
+"這項研究也帶來一些好消息。偶爾漏掉一天，並不會嚴重影響習慣的養成。最重要的是在同樣的情境下重複這個行為，例如每天在同一個時間或同一個地點做。把新習慣跟一件你每天本來就會做的事連在一起，例如刷牙，也能幫助習慣固定下來。研究人員把這種連結叫做「提示」：舊習慣就像在提醒你去做新習慣。",
+"科學家也指出，壞習慣也是用一模一樣的方式養成的，這就是為什麼睡前滑手機這麼難戒掉。所以，如果你的新習慣過了三週還是覺得很難，不要輕易認輸。你可能只是需要更多時間。養成習慣比較像跑馬拉松，而不是短跑。關鍵在於耐心，而不是完美。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"The study found great {A} in how long people needed to form a habit, and daily {B} in the same situation mattered most.",
@@ -450,8 +451,8 @@ SETS.push({
     s:"{A} = to give up; to stop trying",
     blanks:{A:{ans:["throw in the towel", "don't throw in the towel"],src:"-",hint:"第 5 段講新習慣三週後還是很難，作者建議不要怎樣？找一個跟 towel（毛巾）有關的片語。",k:"第 5 段 don't throw in the towel。這個片語來自拳擊比賽：教練把毛巾丟進擂台，表示自己的選手認輸。所以 throw in the towel 就是「認輸、放棄」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Scientists have proved that every habit takes exactly 21 days.","The volunteers in the study chose their own new behaviors.","Missing a single day completely ruined the process.","Doing a behavior in the same situation helped it become automatic.","Every volunteer formed a habit in about 66 days."],
-    a:[1,3],why:["錯。第 1 段：科學家說 21 天的說法太簡單了。","對。第 2 段：志願者各自選了一個新行為。","錯。第 4 段：偶爾漏掉一天不會嚴重影響。","對。第 4 段：在同樣的時間或地點重複最重要。","錯。第 3 段：66 天是平均，每個人從 18 天到 254 天都有。"]},
+    opts:["The volunteers in the study chose their own new behaviors.", "Doing a behavior in the same situation helped it become automatic.", "Scientists have proved that every habit takes exactly 21 days.", "Missing a single day completely ruined the process.", "Every volunteer formed a habit in about 66 days."],
+    a:[0, 1],why:["對。第 2 段：志願者各自選了一個新行為。", "對。第 4 段：在同樣的時間或地點重複最重要。", "錯。第 1 段：科學家說 21 天的說法太簡單了。", "錯。第 4 段：偶爾漏掉一天不會嚴重影響。", "錯。第 3 段：66 天是平均，每個人從 18 天到 254 天都有。"]},
    {type:"single",n:4,pts:"2 分",q:"According to the chart, which of the following is true?",
     opts:["Daily exercise took the shortest time to become automatic.","Drinking water became automatic in fewer than 30 days.","Eating fruit took more than twice as long as daily exercise.","Missing a day slowed down habit formation."],
     a:1,why:["錯。每天運動要 90 天，是最久的。","對。喝水是 20 天，少於 30 天。","錯。吃水果 65 天，比運動 90 天還短。","錯。圖表沒有漏掉一天的資料，這是第 4 段文字的內容，而且文章說漏一天影響不大。"]},
@@ -526,18 +527,18 @@ const FORTUNE=`<svg viewBox="0 0 520 200" role="img" aria-label="時間軸：180
 SETS.push({
   title:"Why Do Zebras Wear Stripes?",img:"",
   p:[
-"Zebras are famous for their bold black-and-white stripes. No two zebras have exactly the same pattern; like human fingerprints, each set of stripes is unique. But why do these animals have stripes at all? Scientists have argued about this question for more than a hundred years. Zebras are also famously hard to tame, which is one reason people ride horses but not zebras.",
+"Zebras are famous for their bold black-and-white stripes. No two zebras have exactly the same pattern; like human fingerprints, each set of stripes is unique. But why do these animals have stripes at all? Scientists have argued about this question for more than a hundred years. Zebras are also famously hard to tame, which is one reason people ride horses but not zebras. There are three species of zebras, and each has its own style of stripes; Grevy's zebras, for example, have the thinnest ones.",
 "Many early explanations focused on lions and other hunters. Some scientists thought the stripes helped zebras hide in tall grass, while others believed that a running herd of striped animals made it hard for a lion to pick out a single target. Another idea was that the stripes helped zebras stay cool under the hot African sun. However, none of these ideas has strong evidence to support it, so the jury is still out on all of them.",
 "Today, the most popular explanation involves a much smaller enemy: biting flies. In Africa, these insects spread deadly diseases, and zebras, with their short hair, are easy targets. In one experiment, researchers in Britain dressed horses in coats of different colors and counted how many flies landed on them. The flies flew toward the striped coats, but they seemed to become confused and failed to land. When the researchers studied videos of the flies, they saw that the insects failed to slow down properly before reaching the stripes, so they bumped into the coats or flew right past. The chart below shows the results.",
 "If this explanation is correct, stripes may play an important role in helping zebras survive. Some farmers have even tried painting stripes on their cows, and early tests suggest that the painted cows are bitten less often. In one study in Japan, cows painted with black-and-white stripes received about half as many fly bites as unpainted cows.",
-"Here is one more surprise: under their fur, zebras have black skin. Scientists also believe that young zebras learn to recognize their mothers partly by their unique stripes. So perhaps the better question is not why zebras have black stripes, but why they have white ones."],
+"Here is one more surprise: under their fur, zebras have black skin. Scientists also believe that young zebras learn to recognize their mothers partly by their unique stripes. Every once in a while, a zebra is even born with spots instead of stripes, though this is extremely rare. So perhaps the better question is not why zebras have black stripes, but why they have white ones."],
   chartAfter:2,chart:ZEBRA,
   tr:[
-"斑馬以醒目的黑白條紋出名。沒有兩隻斑馬的花紋完全一樣；就像人類的指紋，每一隻斑馬的條紋都是獨一無二的。可是，這些動物到底為什麼會有條紋呢？科學家為了這個問題已經爭論了一百多年。斑馬也是出了名的難以馴服，這也是人類騎馬卻不騎斑馬的原因之一。",
+"斑馬以醒目的黑白條紋出名。沒有兩隻斑馬的花紋完全一樣；就像人類的指紋，每一隻斑馬的條紋都是獨一無二的。可是，這些動物到底為什麼會有條紋呢？科學家為了這個問題已經爭論了一百多年。斑馬也是出了名的難以馴服，這也是人類騎馬卻不騎斑馬的原因之一。斑馬一共有三種，每一種的條紋都有自己的風格；例如細紋斑馬的條紋就是最細的。",
 "早期的許多解釋都把焦點放在獅子和其他獵食者身上。有些科學家認為條紋能幫斑馬躲在高高的草叢裡，也有人認為一群奔跑中的條紋動物會讓獅子很難鎖定單一個目標。另一種說法是，條紋能幫斑馬在非洲的大太陽下保持涼爽。不過，這些說法都沒有強而有力的證據支持，所以全都還沒有定論。",
 "現在最受歡迎的解釋，跟一個小得多的敵人有關：會叮咬的蒼蠅。在非洲，這些昆蟲會傳播致命的疾病，而斑馬的毛很短，很容易成為目標。在一項實驗中，英國的研究人員讓馬穿上不同顏色的外套，然後計算有多少蒼蠅降落在牠們身上。蒼蠅會朝條紋外套飛過去，但似乎被搞糊塗了，沒辦法順利降落。研究人員仔細看蒼蠅的影片後發現，這些昆蟲在接近條紋時沒辦法好好減速，所以不是撞上外套，就是直接飛過頭。下方的圖表顯示了實驗結果。",
 "如果這個解釋是對的，條紋可能在幫助斑馬生存這件事上扮演重要的角色。有些農夫甚至試著在牛身上畫條紋，初步的測試顯示，畫了條紋的牛比較少被叮。日本的一項研究發現，身上畫了黑白條紋的牛，被蒼蠅叮的次數大約只有沒畫的牛的一半。",
-"還有一個驚喜：斑馬的毛底下其實是黑色的皮膚。科學家也認為，小斑馬會靠媽媽獨特的條紋來認出自己的媽媽。所以，也許更好的問題不是斑馬為什麼有黑條紋，而是為什麼有白條紋。"],
+"還有一個驚喜：斑馬的毛底下其實是黑色的皮膚。科學家也認為，小斑馬會靠媽媽獨特的條紋來認出自己的媽媽。偶爾甚至會有斑馬一出生身上是斑點而不是條紋，不過這種情況極為罕見。所以，也許更好的問題不是斑馬為什麼有黑條紋，而是為什麼有白條紋。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Stripes seem to cause {A} among biting flies, and this may be important for the zebra's {B} in Africa.",
@@ -547,8 +548,8 @@ SETS.push({
     s:"{A} = people have not yet decided whether something is true",
     blanks:{A:{ans:["the jury is still out", "jury is still out", "the jury is still out on"],src:"-",hint:"第 2 段最後一句講這些早期的說法目前怎麼樣了？找一個跟 jury（陪審團）有關的片語。",k:"第 2 段 so the jury is still out on all of them。jury 是法庭上的陪審團，the jury is still out 字面是「陪審團還在外面討論、還沒做出判決」，引申為「還沒有定論、大家還沒決定」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Every zebra's stripe pattern is different from the others'.","Scientists have long agreed on why zebras have stripes.","There is strong evidence that stripes help zebras hide from lions.","Biting flies can spread deadly diseases in Africa.","Zebras have white skin under their fur."],
-    a:[0,3],why:["對。第 1 段：沒有兩隻斑馬的花紋完全一樣，就像指紋。","錯。第 1 段：科學家已經爭論了一百多年，並沒有一致的看法。","錯。第 2 段：這些早期的說法都沒有強而有力的證據。","對。第 3 段：這些昆蟲在非洲會傳播致命的疾病。","錯。第 5 段：斑馬的毛底下是黑色的皮膚。"]},
+    opts:["Scientists have long agreed on why zebras have stripes.", "Every zebra's stripe pattern is different from the others'.", "Biting flies can spread deadly diseases in Africa.", "There is strong evidence that stripes help zebras hide from lions.", "Zebras have white skin under their fur."],
+    a:[1, 2],why:["錯。第 1 段：科學家已經爭論了一百多年，並沒有一致的看法。", "對。第 1 段：沒有兩隻斑馬的花紋完全一樣，就像指紋。", "對。第 3 段：這些昆蟲在非洲會傳播致命的疾病。", "錯。第 2 段：這些早期的說法都沒有強而有力的證據。", "錯。第 5 段：斑馬的毛底下是黑色的皮膚。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the chart?",
     opts:["The white coat attracted the most fly landings.","Fewer flies landed on the striped coat than on either of the other coats.","Flies landed on the black coat five times as often as on the striped coat.","Cows with painted stripes were bitten less often."],
     a:1,why:["錯。黑色外套 60 次才是最多，白色外套是 45 次。","對。條紋外套只有 15 次，比黑色（60）和白色（45）都少。","錯。60 是 15 的四倍，不是五倍。看到倍數一定要自己算一次。","錯。這是第 4 段文字的內容，圖表裡沒有牛的資料。這種「文章有寫、圖表沒有」的選項是常見陷阱。"]},
@@ -560,16 +561,16 @@ SETS.push({
 SETS.push({
   title:"The Penguin Huddle",img:"",
   p:[
-"Winter in Antarctica is one of the harshest environments on Earth. Temperatures can drop below minus 40°C, and strong winds blow across the ice for days. Yet this is exactly when emperor penguins raise their young. Standing more than one meter tall, they are the largest penguins in the world. They are also excellent divers that can go deeper than 500 meters to hunt for fish.",
-"After a female lays a single egg, she passes it to her partner and heads to the sea to feed. The male then balances the egg on his feet and covers it with a warm fold of skin. Meanwhile, the female may have to walk or slide across the ice for dozens of kilometers to reach open water. For about two months, he stands on the ice without eating anything, so he must be extremely patient. By the time the chick hatches, he may have lost nearly half of his body weight. When the mother finally returns, she finds her partner and chick by recognizing their calls among thousands of others.",
-"To survive the cold, the males gather in tight groups called huddles, sometimes made up of thousands of birds. Inside a huddle, it can be surprisingly warm, sometimes over 20°C, while the birds on the outside face the freezing wind. A huddle is not fixed, though. Since every bird is in the same boat, the penguins take turns, as the diagram below shows: those on the edge slowly move toward the center, and those in the warm middle gradually move back out.",
+"Winter in Antarctica is one of the harshest environments on Earth. Temperatures can drop below minus 40°C, and strong winds blow across the ice for days. Yet this is exactly when emperor penguins raise their young; they are the only penguins that breed during the Antarctic winter. Standing more than one meter tall, they are the largest penguins in the world. They are also excellent divers that can go deeper than 500 meters to hunt for fish.",
+"After a female lays a single egg, she passes it to her partner and heads to the sea to feed. She may have to walk or slide across the ice for dozens of kilometers to reach open water. The male then balances the egg on his feet and covers it with a warm fold of skin. For about two months, he stands on the ice without eating anything, so he must be extremely patient. By the time the chick hatches, he may have lost nearly half of his body weight. When the mother finally returns, she finds her partner and chick by recognizing their calls among thousands of others.",
+"To survive the cold, the males gather in tight groups called huddles, sometimes made up of thousands of birds. Inside a huddle, it can be surprisingly warm, sometimes over 20°C, while the birds on the outside face the freezing wind. Measurements show that birds in a huddle use far less energy to stay warm than birds standing alone. A huddle is not fixed, though. Since every bird is in the same boat, the penguins take turns, as the diagram below shows: those on the edge slowly move toward the center, and those in the warm middle gradually move back out.",
 "Scientists who filmed huddles discovered another secret. Every 30 to 60 seconds, all the penguins take a tiny step at the same time. These small steps travel through the group like a wave, allowing it to stay tightly packed while slowly shifting position. The birds also keep their heads down and their backs to the wind, which helps the whole group lose less heat. No single bird leads this movement; it simply happens when everyone moves together.",
 "In the coldest place on Earth, no single penguin could stay warm alone. Together, however, they turn a crowd into a shelter."],
   chartAfter:2,chart:HUDDLE,
   tr:[
-"南極的冬天是地球上最嚴酷的環境之一。氣溫可能降到零下 40 度以下，強風一連好幾天吹過冰原。然而，皇帝企鵝正是在這個時候養育下一代。牠們站起來超過一公尺高，是世界上體型最大的企鵝。牠們也是潛水高手，可以潛到超過 500 公尺深的地方捕魚。",
-"母企鵝生下唯一的一顆蛋後，會把蛋交給伴侶，然後前往海邊覓食。接著公企鵝把蛋放在腳上保持平衡，再用一層溫暖的皮膚皺褶蓋住它。在此同時，母企鵝可能要在冰上走路或用肚子滑行好幾十公里，才能到達開闊的海面。大約兩個月的時間，牠站在冰上什麼都不吃，所以必須非常有耐心。等到小企鵝孵出來時，牠的體重可能已經掉了將近一半。母企鵝終於回來時，會在好幾千隻企鵝的叫聲中，認出伴侶和孩子的聲音，找到牠們。",
-"為了在寒冷中活下來，公企鵝會緊緊聚在一起，形成所謂的「企鵝團」，有時多達好幾千隻。企鵝團裡面可能出奇地溫暖，有時超過 20 度，而外圈的企鵝則要面對刺骨的寒風。不過，企鵝團並不是固定不動的。因為每一隻企鵝的處境都一樣艱難，牠們會輪流，如下方的示意圖所示：外圈的慢慢往中間移動，溫暖中心的則逐漸移回外面。",
+"南極的冬天是地球上最嚴酷的環境之一。氣溫可能降到零下 40 度以下，強風一連好幾天吹過冰原。然而，皇帝企鵝正是在這個時候養育下一代；牠們是唯一在南極冬天繁殖的企鵝。牠們站起來超過一公尺高，是世界上體型最大的企鵝。牠們也是潛水高手，可以潛到超過 500 公尺深的地方捕魚。",
+"母企鵝生下唯一的一顆蛋後，會把蛋交給伴侶，然後前往海邊覓食。她可能要在冰上走路或用肚子滑行好幾十公里，才能到達開闊的海面。接著公企鵝把蛋放在腳上保持平衡，再用一層溫暖的皮膚皺褶蓋住它。大約兩個月的時間，牠站在冰上什麼都不吃，所以必須非常有耐心。等到小企鵝孵出來時，牠的體重可能已經掉了將近一半。母企鵝終於回來時，會在好幾千隻企鵝的叫聲中，認出伴侶和孩子的聲音，找到牠們。",
+"為了在寒冷中活下來，公企鵝會緊緊聚在一起，形成所謂的「企鵝團」，有時多達好幾千隻。企鵝團裡面可能出奇地溫暖，有時超過 20 度，而外圈的企鵝則要面對刺骨的寒風。測量顯示，待在企鵝團裡的企鵝，保暖所需的能量比單獨站著的企鵝少得多。不過，企鵝團並不是固定不動的。因為每一隻企鵝的處境都一樣艱難，牠們會輪流，如下方的示意圖所示：外圈的慢慢往中間移動，溫暖中心的則逐漸移回外面。",
 "拍攝企鵝團的科學家還發現了另一個祕密。每隔 30 到 60 秒，所有企鵝會同時踏出一小步。這些小步伐像波浪一樣傳過整個群體，讓企鵝團能保持緊密，同時慢慢移動位置。企鵝們也會把頭低下來、背對著風，讓整群企鵝流失的熱量比較少。沒有哪一隻企鵝在指揮這個移動，只要大家一起動，它就自然發生了。",
 "在地球上最冷的地方，沒有一隻企鵝能單獨保持溫暖。但只要聚在一起，牠們就能把一群企鵝變成一座避風港。"],
   q:[
@@ -594,18 +595,18 @@ SETS.push({
 SETS.push({
   title:"The Fortune Cookie's Surprising Journey",img:"",
   p:[
-"At many Chinese restaurants in the United States, a meal ends with a crisp, folded cookie with a small piece of paper inside. The message might predict good luck or offer a bit of advice. Most Americans think of fortune cookies as a Chinese tradition, but if you ask for one in Beijing, you will probably get a puzzled look. In fact, a single company in New York makes millions of them every day.",
-"Many historians now believe that the cookie was invented in Japan. As early as the 1800s, bakeries near Kyoto made a similar cracker called tsujiura senbei. It was larger and darker than today's cookie, it was flavored with sesame and miso instead of vanilla, and its paper fortune was tucked into the outside of the fold rather than hidden inside. A Japanese picture from 1878 even shows a man baking these crackers in a small shop.",
+"At many Chinese restaurants in the United States, a meal ends with a crisp, folded cookie with a small piece of paper inside. The message might predict good luck or offer a bit of advice. Many slips also include a few lucky numbers and, on the back, a Chinese word to learn. Most Americans think of fortune cookies as a Chinese tradition, but if you ask for one in Beijing, you will probably get a puzzled look. In fact, a single company in New York makes millions of them every day.",
+"Many historians now believe that the cookie was invented in Japan. As early as the 1800s, bakeries near Kyoto made a similar cracker called tsujiura senbei. It was larger and darker than today's cookie, it was flavored with sesame and miso instead of vanilla, and its paper fortune was tucked into the outside of the fold rather than hidden inside. A Japanese picture from 1878 even shows a man baking these crackers in a small shop. A few family bakeries near Kyoto still make them by hand today.",
 "Japanese immigrants brought the recipe to California in the early 1900s, and the cookies were sold in Japanese bakeries and tea gardens. During World War II, however, many Japanese Americans were forced to leave their homes and businesses. Chinese American bakers began making the cookies instead, and the cookies soon became a regular part of meals at Chinese restaurants. To this day, people in San Francisco and Los Angeles still argue about which city served them first. The timeline below shows the cookie's journey.",
 "Today, factories in the United States produce about three billion fortune cookies each year, and the cookies remain most popular in America. The fortunes have even made headlines: in 2005, more than a hundred lottery players across the US won large prizes using lucky numbers they had found inside fortune cookies. When one company tried selling them in China in the 1990s, they did not catch on; many people found them too American.",
-"So the next time you crack open a fortune cookie, remember that the real message inside may be about how foods travel and change as people move around the world. Many fortune slips also include a few lucky numbers and, on the back, a Chinese word to learn."],
+"Some people like to read the message before eating the cookie, while others say you must eat it first for the fortune to come true. So the next time you crack open a fortune cookie, remember that the real message inside may be about how foods travel and change as people move around the world."],
   chartAfter:2,chart:FORTUNE,
   tr:[
-"在美國的許多中式餐廳裡，一餐的最後會送上一塊酥脆、摺起來的餅乾，裡面藏著一張小紙條。紙條上的話可能是預言好運，或是給一點人生建議。大多數美國人以為幸運餅乾是中國的傳統，但如果你在北京跟人要一個，對方大概會一臉疑惑。事實上，紐約光是一家公司，每天就做出好幾百萬個幸運餅乾。",
-"現在許多歷史學家認為，這種餅乾其實是在日本發明的。早在 1800 年代，京都附近的店家就會做一種類似的煎餅，叫做「辻占煎餅」。它比現在的幸運餅乾更大、顏色更深，用的是芝麻和味噌調味而不是香草，而且籤紙是夾在摺口的外側，不是藏在裡面。一張 1878 年的日本圖畫，甚至畫著一名男子在小店裡烤這種煎餅。",
+"在美國的許多中式餐廳裡，一餐的最後會送上一塊酥脆、摺起來的餅乾，裡面藏著一張小紙條。紙條上的話可能是預言好運，或是給一點人生建議。很多籤紙上還會附上幾個幸運號碼，背面再印一個可以學的中文詞。大多數美國人以為幸運餅乾是中國的傳統，但如果你在北京跟人要一個，對方大概會一臉疑惑。事實上，紐約光是一家公司，每天就做出好幾百萬個幸運餅乾。",
+"現在許多歷史學家認為，這種餅乾其實是在日本發明的。早在 1800 年代，京都附近的店家就會做一種類似的煎餅，叫做「辻占煎餅」。它比現在的幸運餅乾更大、顏色更深，用的是芝麻和味噌調味而不是香草，而且籤紙是夾在摺口的外側，不是藏在裡面。一張 1878 年的日本圖畫，甚至畫著一名男子在小店裡烤這種煎餅。京都附近還有幾家家族經營的老店，到今天仍然用手工做這種煎餅。",
 "1900 年代初期，日本移民把做法帶到加州，這種餅乾在日本人開的麵包店和茶園裡販售。然而在第二次世界大戰期間，許多日裔美國人被迫離開自己的家和店。華裔美國麵包師傅開始接手製作，這種餅乾很快就成了中式餐廳餐點的固定成員。直到今天，舊金山和洛杉磯的人還在爭論到底是哪個城市最早供應幸運餅乾。下方的時間軸顯示了幸運餅乾的旅程。",
 "如今，美國的工廠每年生產大約三十億個幸運餅乾，而它們依然在美國最受歡迎。幸運餅乾裡的籤紙甚至上過新聞：2005 年，美國各地有一百多位彩券玩家用幸運餅乾裡的幸運號碼中了大獎。1990 年代有一家公司試著在中國販售，結果並沒有流行起來；很多人覺得它們太「美國」了。",
-"所以下次你掰開幸運餅乾時，記得：裡面真正的訊息，也許是關於食物如何隨著人們在世界各地移動而旅行、改變。很多籤紙上還會附上幾個幸運號碼，背面再印一個可以學的中文詞。"],
+"有些人喜歡先看籤紙再吃餅乾，也有人說一定要先吃掉餅乾，籤上的話才會成真。所以下次你掰開幸運餅乾時，記得：裡面真正的訊息，也許是關於食物如何隨著人們在世界各地移動而旅行、改變。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Many historians believe that the {A} of the fortune cookie took place in Japan, yet today the cookie enjoys its greatest {B} in the United States.",
@@ -615,8 +616,8 @@ SETS.push({
     s:"{A} = to become popular",
     blanks:{A:{ans:["catch on", "did not catch on"],src:"-",hint:"第 4 段講幸運餅乾 1990 年代在中國賣得怎麼樣，找一個由 catch 組成的片語。",k:"第 4 段 they did not catch on。catch 是「抓住」，catch on 字面像「被抓上去」，真正的意思是「流行起來、受到歡迎」，就像一個東西被大家「抓住」了。did not catch on 就是「沒有流行起來」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Fortune cookies are a common dessert in Beijing.","The early Japanese crackers were larger and darker than today's cookies.","In the Japanese version, the paper fortune was hidden inside the cracker.","Fortune cookies were once sold in tea gardens in California.","Fortune cookies quickly became popular in China in the 1990s."],
-    a:[1,3],why:["錯。第 1 段：在北京要幸運餅乾，對方大概會一臉疑惑。","對。第 2 段：辻占煎餅比現在的幸運餅乾更大、顏色更深。","錯。第 2 段：籤紙夾在摺口的外側，不是藏在裡面。","對。第 3 段：餅乾在日本人開的麵包店和茶園裡販售。","錯。第 4 段：在中國並沒有流行起來。"]},
+    opts:["Fortune cookies are a common dessert in Beijing.", "In the Japanese version, the paper fortune was hidden inside the cracker.", "Fortune cookies quickly became popular in China in the 1990s.", "The early Japanese crackers were larger and darker than today's cookies.", "Fortune cookies were once sold in tea gardens in California."],
+    a:[3, 4],why:["錯。第 1 段：在北京要幸運餅乾，對方大概會一臉疑惑。", "錯。第 2 段：籤紙夾在摺口的外側，不是藏在裡面。", "錯。第 4 段：在中國並沒有流行起來。", "對。第 2 段：辻占煎餅比現在的幸運餅乾更大、顏色更深。", "對。第 3 段：餅乾在日本人開的麵包店和茶園裡販售。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the timeline?",
     opts:["Chinese American bakers made the cookies before Japanese bakeries in California did.","The cookies were tried in China after Chinese American bakers took them over.","The crackers made near Kyoto were flavored with sesame and miso.","About three billion fortune cookies are made each year."],
     a:1,why:["錯。日本麵包店是 1900 年代初，華裔師傅是 1940 年代，順序相反。","對。華裔師傅接手是 1940 年代，在中國試賣是 1990 年代，在後面。","錯。芝麻和味噌是第 2 段文字的內容，時間軸上沒有。這種「文章有寫、圖沒有」的選項是常見陷阱。","錯。三十億是第 4 段文字的內容，時間軸上沒有這個數字。"]},
@@ -701,18 +702,18 @@ const FREEZE=`<svg viewBox="0 0 480 340" role="img" aria-label="流程圖：冰�
 SETS.push({
   title:"Why Do Our Fingers Wrinkle in Water?",img:"",
   p:[
-"After a long bath or a swim, you may notice that the skin on your fingers and toes has become wrinkled, like a raisin. For many years, people thought the reason was simple: the skin takes in water and swells up. However, scientists now know that this explanation is wrong.",
-"The first clue came from doctors in the 1930s. They noticed that when the nerves in a patient's finger were damaged, that finger did not wrinkle in water. This showed that wrinkling is not just a reaction of the skin; it is controlled by the nervous system. As a rule of thumb, after the hands have been in water for about five minutes, the body makes the blood vessels under the skin of the fingers narrower, and the skin is pulled down into small folds. Today, some doctors even use this simple water test to check whether a patient's nerves are healthy.",
-"But why would the body do this on purpose? One popular idea is that wrinkles help us hold things in wet conditions, just as the patterns on car tires help them hold the road in the rain. In 2013, researchers at a British university tested this idea. They asked people to move small objects, such as marbles, from one box to another, sometimes with dry fingers and sometimes with wrinkled ones. The chart below shows the results.",
-"With wrinkled fingers, people moved wet objects about 12 percent faster. When the objects were dry, however, the results for dry and wrinkled fingers were not different. Some scientists think wrinkles might make it slightly harder to feel very small things, which may be why our fingers are not wrinkled all the time.",
-"So the next time your fingers turn wrinkly in the pool, remember that it is not an accident. Your body may simply be giving you a better grip."],
+"After a long bath or a swim, you may notice that the skin on your fingers and toes has become wrinkled, like a raisin. For many years, people thought the reason was simple: the skin takes in water and swells up. The wrinkles appear mainly on the fingers and toes, not on other parts of the body. However, scientists now know that this explanation is wrong.",
+"The first clue came from doctors in the 1930s. They noticed that when the nerves in a patient's finger were damaged, that finger did not wrinkle in water. This showed that wrinkling is not just a reaction of the skin; it is controlled by the nervous system. As a rule of thumb, after the hands have been in water for about five minutes, the body makes the blood vessels under the skin of the fingers narrower, and the skin is pulled down into small folds. Interestingly, a recent study found that the wrinkles tend to form in the same pattern every time, a little like a fingerprint. Today, some doctors even use this simple water test to check whether a patient's nerves are healthy.",
+"But why would the body do this on purpose? One popular idea is that wrinkles help us hold things in wet conditions, just as the patterns on car tires help them hold the road in the rain. Some monkeys, such as Japanese macaques, also get wrinkly fingers in water. In 2013, researchers at a British university tested this idea. They asked people to move small objects, such as marbles, from one box to another, sometimes with dry fingers and sometimes with wrinkled ones. The chart below shows the results.",
+"With wrinkled fingers, people moved wet objects about 12 percent faster. When the objects were dry, however, the results for dry and wrinkled fingers were not different. However, another study in 2014 found no such advantage, so scientists are still debating the answer. Some scientists think wrinkles might make it slightly harder to feel very small things, which may be why our fingers are not wrinkled all the time.",
+"So the next time your fingers turn wrinkly in the pool, remember that it is not an accident. Your body may simply be giving you a better grip. Interestingly, fingers wrinkle more slowly in salty seawater than in the fresh water of a bath or pool."],
   chartAfter:2,chart:WRINKLE,
   tr:[
-"泡完澡或游完泳之後，你可能會發現手指和腳趾的皮膚變得皺皺的，像葡萄乾一樣。很多年來，大家都以為原因很簡單：皮膚吸了水就脹起來。不過，科學家現在知道這個解釋是錯的。",
-"第一條線索來自 1930 年代的醫生。他們注意到，如果病人某根手指的神經受損，那根手指泡水就不會起皺。這表示起皺不只是皮膚的反應，而是由神經系統控制的。根據經驗法則，手泡在水裡大約五分鐘後，身體會讓手指皮膚底下的血管變窄，皮膚就被往下拉成一道道小皺褶。現在甚至有醫生用這個簡單的泡水測試，來檢查病人的神經是否健康。",
-"可是身體為什麼要特地這樣做呢？一個很受歡迎的說法是：皺紋能幫我們在潮濕的環境中抓住東西，就像輪胎上的紋路能讓車子在雨中抓住路面一樣。2013 年，英國一所大學的研究人員測試了這個說法。他們請受試者把彈珠之類的小東西從一個盒子移到另一個盒子，有時用乾的手指，有時用起皺的手指。下方的圖表顯示了實驗結果。",
-"用起皺的手指，大家搬濕的東西快了大約 12%。不過，當東西是乾的時候，乾手指和皺手指的結果並沒有不同。有些科學家認為，皺紋可能會讓我們比較難摸出非常小的東西，這或許就是手指不會一直都皺皺的原因。",
-"所以下次在游泳池裡手指變皺的時候，記得這可不是意外。你的身體也許只是在幫你抓得更穩。"],
+"泡完澡或游完泳之後，你可能會發現手指和腳趾的皮膚變得皺皺的，像葡萄乾一樣。很多年來，大家都以為原因很簡單：皮膚吸了水就脹起來。皺紋主要出現在手指和腳趾，身體其他部位不會。不過，科學家現在知道這個解釋是錯的。",
+"第一條線索來自 1930 年代的醫生。他們注意到，如果病人某根手指的神經受損，那根手指泡水就不會起皺。這表示起皺不只是皮膚的反應，而是由神經系統控制的。根據經驗法則，手泡在水裡大約五分鐘後，身體會讓手指皮膚底下的血管變窄，皮膚就被往下拉成一道道小皺褶。有趣的是，最近一項研究發現，每次起皺的紋路幾乎都一樣，有點像指紋。現在甚至有醫生用這個簡單的泡水測試，來檢查病人的神經是否健康。",
+"可是身體為什麼要特地這樣做呢？一個很受歡迎的說法是：皺紋能幫我們在潮濕的環境中抓住東西，就像輪胎上的紋路能讓車子在雨中抓住路面一樣。有些猴子，例如日本獼猴，泡水後手指也會起皺。2013 年，英國一所大學的研究人員測試了這個說法。他們請受試者把彈珠之類的小東西從一個盒子移到另一個盒子，有時用乾的手指，有時用起皺的手指。下方的圖表顯示了實驗結果。",
+"用起皺的手指，大家搬濕的東西快了大約 12%。不過，當東西是乾的時候，乾手指和皺手指的結果並沒有不同。不過，2014 年的另一項研究並沒有發現這種好處，所以科學家們還在爭論答案。有些科學家認為，皺紋可能會讓我們比較難摸出非常小的東西，這或許就是手指不會一直都皺皺的原因。",
+"所以下次在游泳池裡手指變皺的時候，記得這可不是意外。你的身體也許只是在幫你抓得更穩。有趣的是，手指泡在鹹鹹的海水裡，起皺的速度比泡在浴缸或游泳池的淡水裡慢。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Doctors can use a simple water test to check the {A} of a patient's nerves, and in the 2013 experiment, wrinkled fingers made no {B} when people moved dry objects.",
@@ -722,8 +723,8 @@ SETS.push({
     s:"{A} = a general rule based on experience, not on exact measurement",
     blanks:{A:{ans:["rule of thumb","a rule of thumb","as a rule of thumb"],src:"-",hint:"第 2 段講手泡水「大約」五分鐘會起皺，前面有一個跟手指有關的片語。",k:"第 2 段 As a rule of thumb, after the hands have been in water for about five minutes...。rule of thumb 是「經驗法則、大致的估算」，字面是「拇指的規則」：從前的人常用拇指大概量長度，所以引申為「不精確但好用的估計」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Fingers wrinkle because the skin takes in water and swells up.","A finger with damaged nerves does not wrinkle in water.","Fingers start to wrinkle after about an hour in water.","The 2013 experiment was done by researchers in Britain.","Wrinkled fingers help people move dry objects faster."],
-    a:[1,3],why:["錯。第 1 段：這是以前的想法，科學家現在知道這個解釋是錯的。","對。第 2 段：神經受損的手指泡水不會起皺。","錯。第 2 段：大約五分鐘就會開始起皺，不是一小時。","對。第 3 段：researchers at a British university。","錯。第 4 段：搬乾的東西時，乾手指和皺手指的結果沒有不同。"]},
+    opts:["A finger with damaged nerves does not wrinkle in water.", "Fingers wrinkle because the skin takes in water and swells up.", "Fingers start to wrinkle after about an hour in water.", "The 2013 experiment was done by researchers in Britain.", "Wrinkled fingers help people move dry objects faster."],
+    a:[0, 3],why:["對。第 2 段：神經受損的手指泡水不會起皺。", "錯。第 1 段：這是以前的想法，科學家現在知道這個解釋是錯的。", "錯。第 2 段：大約五分鐘就會開始起皺，不是一小時。", "對。第 3 段：researchers at a British university。", "錯。第 4 段：搬乾的東西時，乾手指和皺手指的結果沒有不同。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the chart?",
     opts:["Wrinkled fingers moved dry objects faster than dry fingers did.","With dry fingers, moving wet objects took longer than moving dry objects.","Wrinkled fingers moved wet objects twice as fast as dry fingers did.","Fingers begin to wrinkle after about five minutes in water."],
     a:1,why:["錯。搬乾的東西時，兩種手指都是 40 秒，一樣快。","對。用乾手指搬濕的東西要 50 秒，搬乾的東西只要 40 秒，濕的比較花時間。","錯。50 秒和 44 秒差不多，不是兩倍。看到倍數一定要自己算一次。","錯。五分鐘是第 2 段文字的內容，圖表裡沒有。這種「文章有寫、圖表沒有」的選項是常見陷阱。"]},
@@ -735,18 +736,18 @@ SETS.push({
 SETS.push({
   title:"The Sticky Note That Almost Wasn't",img:"",
   p:[
-"Small yellow sticky notes can be found in offices, classrooms, and bedrooms all over the world. They stick to almost anything, yet they come off easily without leaving a mark. Surprisingly, this useful product began as a mistake.",
-"In 1968, Spencer Silver, a scientist at the American company 3M, was trying to make a very strong glue for airplanes. Instead, he made an unusually weak one. It could hold paper in place, but the paper could be pulled off easily, and the glue could be used again and again. Silver was sure his weak glue was valuable, but for years, no one at the company could think of a use for it.",
-"The answer finally came from Art Fry, another 3M scientist who sang in a church choir. Every Sunday, the paper bookmarks in his songbook kept falling out. In 1974, he remembered Silver's glue and put some on his bookmarks. They stayed in place and did not tear the pages when he removed them. Fry soon realized that the sticky paper could also be used to leave short messages. The timeline below shows the note's journey from the lab to the stores.",
-"When the notes were first tested in stores in 1977 under the name Press 'n Peel, sales were poor, because people did not understand what they were for. So the next year, 3M gave away free samples in one American city, and almost everyone who tried them wanted to buy more. In 1980, the notes went on sale across the US under a new name, Post-it Notes, and this time they sold like hot cakes.",
-"And why yellow? That was another accident. The lab next door happened to have some extra yellow paper, so that was the paper the team used. More than forty years later, yellow is still the color most people picture when they think of sticky notes."],
+"Small yellow sticky notes can be found in offices, classrooms, and bedrooms all over the world. They stick to almost anything, yet they come off easily without leaving a mark. Today, they are sold in more than 100 countries. Surprisingly, this useful product began as a mistake.",
+"In 1968, Spencer Silver, a scientist at the American company 3M, was trying to make a very strong glue for airplanes. Instead, he made an unusually weak one. It could hold paper in place, but the paper could be pulled off easily, and the glue could be used again and again. The glue was made of tiny sticky balls; because only part of each ball touched the paper, it held lightly. Silver was sure his weak glue was valuable, but for years, no one at the company could think of a use for it.",
+"The answer finally came from Art Fry, another 3M scientist who sang in a church choir. Every Sunday, the paper bookmarks in his songbook kept falling out. In 1974, he remembered Silver's glue and put some on his bookmarks. They stayed in place and did not tear the pages when he removed them. He later said the idea came to him while he was sitting in church. Fry soon realized that the sticky paper could also be used to leave short messages. The timeline below shows the note's journey from the lab to the stores.",
+"When the notes were first tested in stores in 1977 under the name Press 'n Peel, sales were poor, because people did not understand what they were for. So the next year, 3M gave away free samples in one American city, and almost everyone who tried them wanted to buy more. The city was Boise, Idaho, and the promotion became known as the \"Boise Blitz.\" In 1980, the notes went on sale across the US under a new name, Post-it Notes, and this time they sold like hot cakes.",
+"And why yellow? That was another accident. The lab next door happened to have some extra yellow paper, so that was the paper the team used. More than forty years later, yellow is still the color most people picture when they think of sticky notes. Today, sticky notes come in dozens of colors and shapes, but the classic yellow square remains the most familiar."],
   chartAfter:2,chart:POSTIT,
   tr:[
-"小小的黃色便利貼在世界各地的辦公室、教室和房間裡都看得到。它們幾乎什麼東西都能黏，撕下來卻很容易，也不會留下痕跡。令人意外的是，這個好用的產品一開始其實是個錯誤。",
-"1968 年，美國 3M 公司的科學家史賓塞．席佛正想做出一種給飛機用、非常強力的膠。結果他做出來的卻是一種特別弱的膠。它能把紙固定住，但紙很容易就撕得下來，而且這種膠可以重複使用很多次。席佛很確定他的弱膠很有價值，但好幾年來，公司裡沒有人想得到它能用來做什麼。",
-"答案最後來自另一位 3M 科學家亞特．富萊，他在教會的詩班唱歌。每個星期天，他歌本裡的紙書籤總是掉出來。1974 年，他想起席佛的膠，就在書籤上塗了一點。書籤不但固定住了，拿下來的時候也不會撕破書頁。富萊很快就發現，這種會黏的紙也可以拿來留簡短的訊息。下方的時間軸顯示了便利貼從實驗室走到商店的過程。",
-"1977 年，這種便條紙以 Press 'n Peel 的名字第一次在商店試賣，但銷量很差，因為大家不懂它是用來做什麼的。所以隔年，3M 在美國的一個城市免費發送試用品，結果幾乎每個試用過的人都想再買。1980 年，這種便條紙換了一個新名字 Post-it 便利貼在全美上市，這一次賣得超級好。",
-"那為什麼是黃色的呢？那又是一個意外。隔壁的實驗室剛好有一些多出來的黃色紙，所以團隊就用了那些紙。四十多年後，大家一想到便利貼，腦中浮現的仍然是黃色。"],
+"小小的黃色便利貼在世界各地的辦公室、教室和房間裡都看得到。它們幾乎什麼東西都能黏，撕下來卻很容易，也不會留下痕跡。如今，便利貼在一百多個國家都有販售。令人意外的是，這個好用的產品一開始其實是個錯誤。",
+"1968 年，美國 3M 公司的科學家史賓塞．席佛正想做出一種給飛機用、非常強力的膠。結果他做出來的卻是一種特別弱的膠。它能把紙固定住，但紙很容易就撕得下來，而且這種膠可以重複使用很多次。這種膠是由很多微小的黏性小球組成的；因為每顆小球只有一部分碰到紙，所以黏得不牢。席佛很確定他的弱膠很有價值，但好幾年來，公司裡沒有人想得到它能用來做什麼。",
+"答案最後來自另一位 3M 科學家亞特．富萊，他在教會的詩班唱歌。每個星期天，他歌本裡的紙書籤總是掉出來。1974 年，他想起席佛的膠，就在書籤上塗了一點。書籤不但固定住了，拿下來的時候也不會撕破書頁。他後來說，這個點子是他坐在教堂裡時想到的。富萊很快就發現，這種會黏的紙也可以拿來留簡短的訊息。下方的時間軸顯示了便利貼從實驗室走到商店的過程。",
+"1977 年，這種便條紙以 Press 'n Peel 的名字第一次在商店試賣，但銷量很差，因為大家不懂它是用來做什麼的。所以隔年，3M 在美國的一個城市免費發送試用品，結果幾乎每個試用過的人都想再買。那個城市就是愛達荷州的波夕，這次促銷活動後來被稱為「波夕閃電戰」。1980 年，這種便條紙換了一個新名字 Post-it 便利貼在全美上市，這一次賣得超級好。",
+"那為什麼是黃色的呢？那又是一個意外。隔壁的實驗室剛好有一些多出來的黃色紙，所以團隊就用了那些紙。四十多年後，大家一想到便利貼，腦中浮現的仍然是黃色。現在的便利貼有幾十種顏色和形狀，但最經典的黃色正方形仍然是大家最熟悉的。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Spencer Silver had hoped to make a glue of great {A}, but he still believed that his weak glue had real {B}.",
@@ -756,8 +757,8 @@ SETS.push({
     s:"{A} = were sold very quickly and in large numbers",
     blanks:{A:{ans:["sold like hot cakes","sold like hotcakes","sell like hot cakes","sell like hotcakes"],src:"-",hint:"第 4 段最後一句，1980 年全美上市「這一次」賣得怎麼樣？找一個四個字的片語。",k:"第 4 段 this time they sold like hot cakes。sell like hot cakes 是「賣得很快、非常暢銷」，字面是「像熱鬆餅一樣賣」：剛煎好的鬆餅一下就被搶光，所以引申為「熱賣」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Spencer Silver was trying to make a very weak glue.","Art Fry used the glue to keep his bookmarks in place.","The notes sold well as soon as they appeared in stores in 1977.","3M gave away free samples before selling the notes across the US.","The notes are yellow because customers chose that color."],
-    a:[1,3],why:["錯。第 2 段：他本來想做非常強力的膠，結果才做出弱膠。","對。第 3 段：他把膠塗在書籤上，書籤就固定住了。","錯。第 4 段：1977 年試賣時銷量很差。","對。第 4 段：先在一個城市免費發送試用品，1980 年才全美上市。","錯。第 5 段：是因為隔壁實驗室剛好有多的黃色紙，不是顧客選的。"]},
+    opts:["Spencer Silver was trying to make a very weak glue.", "The notes sold well as soon as they appeared in stores in 1977.", "Art Fry used the glue to keep his bookmarks in place.", "The notes are yellow because customers chose that color.", "3M gave away free samples before selling the notes across the US."],
+    a:[2, 4],why:["錯。第 2 段：他本來想做非常強力的膠，結果才做出弱膠。", "錯。第 4 段：1977 年試賣時銷量很差。", "對。第 3 段：他把膠塗在書籤上，書籤就固定住了。", "錯。第 5 段：是因為隔壁實驗室剛好有多的黃色紙，不是顧客選的。", "對。第 4 段：先在一個城市免費發送試用品，1980 年才全美上市。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the timeline?",
     opts:["Art Fry had the bookmark idea before the weak glue was invented.","The notes were tested as Press 'n Peel before they were sold as Post-it Notes.","The free samples were given out in the same year as the first store test.","The notes are yellow because the lab next door had extra yellow paper."],
     a:1,why:["錯。弱膠是 1968 年發明的，書籤的點子是 1974 年，順序相反。","對。1977 年以 Press 'n Peel 試賣，1980 年才以 Post-it Notes 販售。","錯。試賣是 1977 年，免費試用是 1978 年，不是同一年。","錯。黃色的原因是第 5 段文字的內容，時間軸上沒有。這種「文章有寫、圖沒有」的選項是常見陷阱。"]},
@@ -769,18 +770,18 @@ SETS.push({
 SETS.push({
   title:"Who Sleeps the Most?",img:"",
   p:[
-"Humans spend about one third of their lives asleep. That may sound like a lot, but compared with some animals, we hardly sleep at all. In the animal world, the amount of sleep varies greatly, from just a couple of hours a day to nearly the whole day.",
-"Near the top of the list are koalas, which sleep around 20 hours a day. Their main food, eucalyptus leaves, provides very little energy and is hard to digest, so koalas save energy by resting most of the time. Brown bats are also champion sleepers. They hang upside down in dark caves for about 20 hours a day and wake up mainly at night to catch insects.",
-"Large plant-eating animals, on the other hand, sleep very little. Giraffes need to spend many hours eating, and lying down makes them easy targets for lions. As a result, they usually sleep less than five hours a day, often standing up and in short naps of just a few minutes. Wild elephants may sleep even less: one study found that they slept only about two hours a night. The chart below compares the daily sleep of several animals.",
-"Some animals have found even stranger ways to rest. Dolphins live in the water but must come up to the surface to breathe, so they cannot fall into a deep sleep for long. Instead, they let one half of the brain sleep while the other half stays awake, often keeping one eye open.",
-"Whether it is twenty hours or two, each animal's sleep fits its own way of life. For humans, scientists say that most teenagers need around eight to ten hours a night, which is more than many students actually get. So tonight, instead of scrolling on your phone, maybe it is time to hit the sack a little earlier."],
+"Humans spend about one third of their lives asleep. That may sound like a lot, but compared with some animals, we hardly sleep at all. In the animal world, the amount of sleep varies greatly, from just a couple of hours a day to nearly the whole day. Scientists still do not fully understand why animals sleep, but almost every animal studied so far needs some kind of rest.",
+"Near the top of the list are koalas, which sleep around 20 hours a day. Their main food, eucalyptus leaves, provides very little energy and is hard to digest, so koalas save energy by resting most of the time. Armadillos and some pythons also sleep around 18 hours a day. Brown bats are also champion sleepers. They hang upside down in dark caves for about 20 hours a day and wake up mainly at night to catch insects.",
+"Large plant-eating animals, on the other hand, sleep very little. Giraffes need to spend many hours eating, and lying down makes them easy targets for lions. As a result, they usually sleep less than five hours a day, often standing up and in short naps of just a few minutes. Wild elephants may sleep even less: one study found that they slept only about two hours a night. The elephants in that study sometimes went almost two days without sleeping at all. The chart below compares the daily sleep of several animals.",
+"Some animals have found even stranger ways to rest. Dolphins live in the water but must come up to the surface to breathe, so they cannot fall into a deep sleep for long. Instead, they let one half of the brain sleep while the other half stays awake, often keeping one eye open. Some birds can do the same trick, which lets them rest while flying across the ocean for weeks.",
+"Whether it is twenty hours or two, each animal's sleep fits its own way of life. For humans, scientists say that most teenagers need around eight to ten hours a night, which is more than many students actually get. Part of the problem is that a teenager's body clock naturally shifts later, so many teens do not feel sleepy until late at night. So tonight, instead of scrolling on your phone, maybe it is time to hit the sack a little earlier."],
   chartAfter:2,chart:SLEEP,
   tr:[
-"人一生大約有三分之一的時間在睡覺。這聽起來好像很多，但跟某些動物比起來，我們幾乎算是沒在睡。在動物的世界裡，睡眠時間差異很大，從一天只睡兩三個小時，到幾乎整天都在睡都有。",
-"排在最前面的是無尾熊，牠們一天大約睡 20 個小時。牠們的主食尤加利葉提供的能量非常少，又很難消化，所以無尾熊大部分時間都在休息來節省能量。棕蝠也是睡覺冠軍。牠們一天大約有 20 個小時倒掛在黑暗的洞穴裡，主要在晚上醒來抓昆蟲。",
-"相反地，大型的草食動物睡得很少。長頸鹿得花很多時間吃東西，而且躺下來會讓牠們很容易成為獅子的目標。因此，牠們一天通常睡不到五個小時，常常是站著睡，而且每次只小睡幾分鐘。野生大象可能睡得更少：一項研究發現，牠們一個晚上只睡大約兩個小時。下方的圖表比較了幾種動物每天的睡眠時間。",
-"有些動物甚至找到了更奇特的休息方式。海豚住在水裡，卻必須浮到水面上呼吸，所以不能長時間沉睡。牠們的做法是讓一半的大腦睡覺，另一半保持清醒，而且常常會張著一隻眼睛。",
-"不管是二十個小時還是兩個小時，每種動物的睡眠都配合著牠自己的生活方式。至於人類，科學家說大多數青少年一個晚上需要大約八到十個小時的睡眠，這比很多學生實際睡的還要多。所以今晚，與其一直滑手機，也許該早點上床睡覺了。"],
+"人一生大約有三分之一的時間在睡覺。這聽起來好像很多，但跟某些動物比起來，我們幾乎算是沒在睡。在動物的世界裡，睡眠時間差異很大，從一天只睡兩三個小時，到幾乎整天都在睡都有。科學家到現在還不完全了解動物為什麼要睡覺，但目前研究過的動物，幾乎都需要某種形式的休息。",
+"排在最前面的是無尾熊，牠們一天大約睡 20 個小時。牠們的主食尤加利葉提供的能量非常少，又很難消化，所以無尾熊大部分時間都在休息來節省能量。犰狳和某些蟒蛇一天也大約睡 18 個小時。棕蝠也是睡覺冠軍。牠們一天大約有 20 個小時倒掛在黑暗的洞穴裡，主要在晚上醒來抓昆蟲。",
+"相反地，大型的草食動物睡得很少。長頸鹿得花很多時間吃東西，而且躺下來會讓牠們很容易成為獅子的目標。因此，牠們一天通常睡不到五個小時，常常是站著睡，而且每次只小睡幾分鐘。野生大象可能睡得更少：一項研究發現，牠們一個晚上只睡大約兩個小時。那項研究裡的大象，有時甚至將近兩天完全沒睡。下方的圖表比較了幾種動物每天的睡眠時間。",
+"有些動物甚至找到了更奇特的休息方式。海豚住在水裡，卻必須浮到水面上呼吸，所以不能長時間沉睡。牠們的做法是讓一半的大腦睡覺，另一半保持清醒，而且常常會張著一隻眼睛。有些鳥也會這一招，讓牠們能一邊飛越海洋好幾個星期，一邊休息。",
+"不管是二十個小時還是兩個小時，每種動物的睡眠都配合著牠自己的生活方式。至於人類，科學家說大多數青少年一個晚上需要大約八到十個小時的睡眠，這比很多學生實際睡的還要多。部分原因是青少年的生理時鐘本來就會往後延，所以很多青少年要到很晚才會想睡。所以今晚，與其一直滑手機，也許該早點上床睡覺了。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Koalas rest most of the day partly because eucalyptus leaves need a long time for {A}, while dolphins cannot sleep deeply because they must come up to the surface to take a {B}.",
@@ -790,8 +791,8 @@ SETS.push({
     s:"{A} = to go to bed",
     blanks:{A:{ans:["hit the sack"],src:"-",hint:"第 5 段最後一句，與其一直滑手機，今晚該早點做什麼？找一個三個字的片語。",k:"第 5 段 maybe it is time to hit the sack a little earlier。hit the sack 是「上床睡覺」，字面是「打袋子」：sack 指以前用布袋裝稻草做成的床墊，所以引申為「去睡覺」。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Koalas sleep more than humans do.","Brown bats are active mainly during the day.","Giraffes usually sleep for many hours at a time.","A dolphin can rest one half of its brain while the other half stays awake.","Scientists say most teenagers need less than six hours of sleep."],
-    a:[0,3],why:["對。第 2 段：無尾熊一天大約睡 20 小時，人類大約 8 小時。","錯。第 2 段：棕蝠主要在晚上醒來抓昆蟲。","錯。第 3 段：長頸鹿每次只小睡幾分鐘。","對。第 4 段：讓一半的大腦睡覺，另一半保持清醒。","錯。第 5 段：青少年需要大約八到十個小時。"]},
+    opts:["Koalas sleep more than humans do.", "Brown bats are active mainly during the day.", "A dolphin can rest one half of its brain while the other half stays awake.", "Giraffes usually sleep for many hours at a time.", "Scientists say most teenagers need less than six hours of sleep."],
+    a:[0, 2],why:["對。第 2 段：無尾熊一天大約睡 20 小時，人類大約 8 小時。", "錯。第 2 段：棕蝠主要在晚上醒來抓昆蟲。", "對。第 4 段：讓一半的大腦睡覺，另一半保持清醒。", "錯。第 3 段：長頸鹿每次只小睡幾分鐘。", "錯。第 5 段：青少年需要大約八到十個小時。"]},
    {type:"single",n:4,pts:"2 分",q:"Which of the following is supported by the chart?",
     opts:["House cats sleep more than humans but less than koalas.","Giraffes sleep about twice as long as humans.","Wild elephants sleep the least because lions hunt them.","Dolphins usually sleep with one eye open."],
     a:0,why:["對。家貓約 13 小時，比人類（8）多、比無尾熊（20）少。","錯。長頸鹿約 4.5 小時，大約是人類的一半，不是兩倍。","錯。圖表只有睡眠時數，看不出原因；而且文章裡怕獅子的是長頸鹿。","錯。海豚是第 4 段文字的內容，圖表裡沒有海豚。這種「文章有寫、圖表沒有」的選項是常見陷阱。"]},
@@ -804,17 +805,17 @@ SETS.push({
   title:"What Is Brain Freeze?",img:"",
   p:[
 "You take a big bite of ice cream on a hot day, and suddenly a sharp pain hits your forehead. This is commonly called brain freeze, or an ice cream headache. Its scientific name is much longer: sphenopalatine ganglioneuralgia. Luckily, it is far less serious than it sounds.",
-"In fact, brain freeze does not start in the brain at all. It starts in the roof of your mouth. When something very cold touches this area, the blood vessels there quickly become narrow to keep in heat. Moments later, they suddenly open wide again to let warm blood rush in. Nerves notice this sudden change and send a pain signal to the brain. Some studies suggest that people who often suffer from migraines, a type of serious headache, are more likely to get brain freeze.",
-"Here is the strange part. The nerve that carries the signal also serves the face and forehead, so the brain cannot tell exactly where the pain is coming from. As a result, you feel the pain in your forehead, not in your mouth. Doctors call this kind of confusion \"referred pain\"; it also explains why some people feel pain in their left arm during a heart attack. The diagram below shows how a brain freeze happens.",
+"In fact, brain freeze does not start in the brain at all. It starts in the roof of your mouth. This area is especially sensitive because it has many blood vessels close to the surface. When something very cold touches this area, the blood vessels there quickly become narrow to keep in heat. Moments later, they suddenly open wide again to let warm blood rush in. Nerves notice this sudden change and send a pain signal to the brain. Some studies suggest that people who often suffer from migraines, a type of serious headache, are more likely to get brain freeze.",
+"Here is the strange part. The nerve that carries the signal also serves the face and forehead, so the brain cannot tell exactly where the pain is coming from. As a result, you feel the pain in your forehead, not in your mouth. This is also why the pain can feel as if it is coming from behind your eyes. Doctors call this kind of confusion \"referred pain\"; it also explains why some people feel pain in their left arm during a heart attack. The diagram below shows how a brain freeze happens.",
 "The good news is that brain freeze does not last long. Most cases are over in less than a minute. If you want it to end even faster, press your tongue against the roof of your mouth, or drink something warm. Both ways help heat the area back up. Brain freeze can even happen in winter, as long as something cold touches the roof of the mouth.",
-"Of course, the best way to avoid brain freeze is to eat cold food slowly, because eating it too fast is what usually triggers the pain. Interestingly, scientists have used brain freeze to study other headaches, since it is one of the few kinds of headache they can safely cause on purpose. But for many ice cream lovers, a few seconds of pain is a small price to pay."],
+"Of course, the best way to avoid brain freeze is to eat cold food slowly, because eating it too fast is what usually triggers the pain. Interestingly, scientists have used brain freeze to study other headaches, since it is one of the few kinds of headache they can safely cause on purpose. In one such study, volunteers sipped ice water through a straw aimed at the roof of the mouth. But for many ice cream lovers, a few seconds of pain is a small price to pay."],
   chartAfter:2,chart:FREEZE,
   tr:[
 "大熱天裡你咬了一大口冰淇淋，額頭突然一陣刺痛。這通常被叫做「腦凍結」，或是「冰淇淋頭痛」。它的學名長得多：蝶腭神經節神經痛。幸好，它其實遠沒有聽起來那麼嚴重。",
-"事實上，腦凍結根本不是從大腦開始的，而是從你的上顎開始。當非常冰的東西碰到這個地方，那裡的血管會很快變窄來保住熱量。過一下子，血管又突然張開，讓溫暖的血液湧進來。神經察覺到這個突然的變化，就把痛的訊號送到大腦。有些研究指出，常常偏頭痛（一種嚴重的頭痛）的人，比較容易發生腦凍結。",
-"奇怪的地方來了。負責傳送這個訊號的神經同時也管臉部和額頭，所以大腦分不清楚痛到底是從哪裡來的。結果，你會覺得痛在額頭，而不是在嘴巴裡。醫生把這種搞錯位置的情形叫做「轉移痛」；這也解釋了為什麼有些人心臟病發作時，會覺得左手臂痛。下方的流程圖顯示了腦凍結是怎麼發生的。",
+"事實上，腦凍結根本不是從大腦開始的，而是從你的上顎開始。這個地方特別敏感，因為有很多血管很靠近表面。當非常冰的東西碰到這個地方，那裡的血管會很快變窄來保住熱量。過一下子，血管又突然張開，讓溫暖的血液湧進來。神經察覺到這個突然的變化，就把痛的訊號送到大腦。有些研究指出，常常偏頭痛（一種嚴重的頭痛）的人，比較容易發生腦凍結。",
+"奇怪的地方來了。負責傳送這個訊號的神經同時也管臉部和額頭，所以大腦分不清楚痛到底是從哪裡來的。結果，你會覺得痛在額頭，而不是在嘴巴裡。這也是為什麼那種痛會讓人覺得好像是從眼睛後面傳來的。醫生把這種搞錯位置的情形叫做「轉移痛」；這也解釋了為什麼有些人心臟病發作時，會覺得左手臂痛。下方的流程圖顯示了腦凍結是怎麼發生的。",
 "好消息是，腦凍結不會持續很久。大部分不到一分鐘就結束了。如果想讓它更快結束，可以把舌頭抵住上顎，或是喝點溫的東西。這兩種方法都能讓那個部位重新暖起來。就算是冬天也可能發生，只要有冰冷的東西碰到上顎就會。",
-"當然，避免腦凍結最好的方法就是慢慢吃冰的東西，因為吃太快通常就是引發疼痛的原因。有趣的是，科學家會用腦凍結來研究其他頭痛，因為這是少數能安全地刻意引發的頭痛之一。不過對很多冰淇淋愛好者來說，痛個幾秒鐘只是一點小小的代價。"],
+"當然，避免腦凍結最好的方法就是慢慢吃冰的東西，因為吃太快通常就是引發疼痛的原因。有趣的是，科學家會用腦凍結來研究其他頭痛，因為這是少數能安全地刻意引發的頭痛之一。在其中一項研究裡，志願者用吸管對著上顎喝冰水。不過對很多冰淇淋愛好者來說，痛個幾秒鐘只是一點小小的代價。"],
   q:[
    {type:"fill",n:1,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
     s:"Brain freeze gives people a painful {A} in the forehead, but its {B} is usually less than a minute.",
@@ -824,8 +825,8 @@ SETS.push({
     s:"{A} = causes something to start happening",
     blanks:{A:{ans:["triggers","trigger"],src:"-",hint:"第 5 段講吃太快「引發」疼痛，找那個動詞。",k:"第 5 段 eating it too fast is what usually triggers the pain。trigger 當動詞是「引發、觸發」，例如 trigger an allergy（引發過敏）；當名詞是槍的「扳機」，一扣下去就引發後面的事。"}}},
    {type:"multi",n:3,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["Brain freeze begins in the roof of the mouth.","The pain of brain freeze is felt mainly in the mouth.","Brain freeze is a serious problem that needs a doctor.","Drinking something warm can help end brain freeze sooner.","Eating cold food quickly is the best way to avoid brain freeze."],
-    a:[0,3],why:["對。第 2 段：It starts in the roof of your mouth。","錯。第 3 段：痛是感覺在額頭，不是在嘴巴裡。","錯。第 1 段：它遠沒有聽起來那麼嚴重。","對。第 4 段：喝點溫的東西可以讓它更快結束。","錯。第 5 段：最好的方法是慢慢吃，不是吃快。"]},
+    opts:["The pain of brain freeze is felt mainly in the mouth.", "Brain freeze begins in the roof of the mouth.", "Brain freeze is a serious problem that needs a doctor.", "Drinking something warm can help end brain freeze sooner.", "Eating cold food quickly is the best way to avoid brain freeze."],
+    a:[1, 3],why:["錯。第 3 段：痛是感覺在額頭，不是在嘴巴裡。", "對。第 2 段：It starts in the roof of your mouth。", "錯。第 1 段：它遠沒有聽起來那麼嚴重。", "對。第 4 段：喝點溫的東西可以讓它更快結束。", "錯。第 5 段：最好的方法是慢慢吃，不是吃快。"]},
    {type:"single",n:4,pts:"2 分",q:"According to the diagram, what happens right after the blood vessels suddenly open wide again?",
     opts:["Something cold touches the roof of the mouth.","Nerves send a pain signal to the brain.","The pain goes away in less than a minute.","You press your tongue against the roof of your mouth."],
     a:1,why:["錯。這是第 ① 步，在血管張開之前。","對。圖的第 ③ 步是血管突然張開，接著第 ④ 步是神經把痛的訊號送到大腦。","錯。不到一分鐘結束是第 4 段文字的內容，圖裡沒有。這種「文章有寫、圖沒有」的選項是常見陷阱。","錯。用舌頭抵住上顎是第 4 段文字的內容，圖裡沒有。"]},
@@ -1234,8 +1235,8 @@ SETS.push({
      {name:"Gift Shop",ans:"G",k:"第 5 段：從咖啡館過木橋（Bridge）橫跨池塘，就是園區東北角的禮品店，所以是 G。F 在噴水池東邊、池塘旁，是咖啡館，題目沒有問。"}],
     hint:"先在地圖上找到大門和指北針（N），想像自己從大門走進去、面向北方：右手邊是東、左手邊是西。再利用文章提到的地標（公車站、廁所、遊樂場、木橋）一棟一棟找。記得有一個代號用不到：第 5 段提到的另一個地點不在題目裡。"},
    {type:"multi",n:4,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
-    opts:["The park is open seven days a week.","Visitors to the Mirror Maze are given gloves.","The café is on the west side of the fountain.","T. rex lived closer in time to humans than to Stegosaurus.","A day on Venus is shorter than its year."],
-    a:[1,3],why:["錯。第 5 段：星期一不開放。","對。第 2 段：遊客會拿到棉手套。","錯。第 5 段：咖啡館在噴水池的東邊；西邊是恐龍館。","對。第 3 段：暴龍的年代離我們比離劍龍還近。","錯。第 3 段：金星上的一天比它的一年還要長。"]},
+    opts:["The park is open seven days a week.", "The café is on the west side of the fountain.", "A day on Venus is shorter than its year.", "Visitors to the Mirror Maze are given gloves.", "T. rex lived closer in time to humans than to Stegosaurus."],
+    a:[3, 4],why:["錯。第 5 段：星期一不開放。", "錯。第 5 段：咖啡館在噴水池的東邊；西邊是恐龍館。", "錯。第 3 段：金星上的一天比它的一年還要長。", "對。第 2 段：遊客會拿到棉手套。", "對。第 3 段：暴龍的年代離我們比離劍龍還近。"]},
    {type:"short",n:5,pts:"2 分",inst:"請以英文作答。",q:"If you want to see a show at the Space Dome, what is the latest time it can start?",
     check:v=>/(4|four)/.test(v),model:"(At) 4 p.m. / four o'clock in the afternoon.",hint:"回到第 5 段最後幾句，找 Space Dome 和 last show。",k:"答案在第 5 段：the last show at the Space Dome starts at 4 p.m.。"}
   ]
@@ -1342,6 +1343,93 @@ SETS.push({
   ]
 });
 
+SETS.push({
+  title:"Should Restaurants Charge Diners for Leftover Food?",tag:"議題討論",img:"",forum:true,
+  p:[
+"A recent UN report found that more than one billion tonnes of food was wasted around the world in 2022. In 2021, China passed a law that allows restaurants to charge diners who leave too much food on their plates. Should restaurants everywhere be allowed to do the same? Here is what our readers said.",
+"Grace, buffet owner: At my buffet, many customers' eyes are bigger than their stomachs. They pile their plates high and leave half of the food behind. Last year, I put up a sign: NT$100 for every unfinished plate. Waste dropped by nearly half, and I've hardly ever had to collect the fee. The sign alone does the job.",
+"Tom, college student: Once I pay for a meal, the food is mine. If I'm full, I'm full. Forcing myself to keep eating just to avoid a fine is bad for my health. Restaurants should serve smaller portions instead of punishing their customers.",
+"Dr. Helen Park, environmental scientist: Wasted food doesn't just disappear. When it rots in landfills, it gives off methane, a gas that traps heat about 80 times more strongly than carbon dioxide over twenty years. Food waste causes 8 to 10 percent of the greenhouse gases humans produce. Any rule that keeps food off the garbage pile is worth trying.",
+"Mrs. Lin, mother of three: My youngest son is four. Young children often can't tell how hungry they are until they start eating. Am I supposed to pay a fine every time he changes his mind? Family dinners out would turn into a battle.",
+"Min-jun, office worker from South Korea: In Korea, we have paid for food waste by weight since 2013. People drop their leftovers into special bins and are charged for every kilogram. In the mid-1990s, only about 2 percent of our food waste was recycled. Today, the figure is over 90 percent. When waste costs money, people change their habits.",
+"Chef Antonio, restaurant owner: A fine treats the customer as the problem, but the real problem starts in the kitchen. Restaurants cook too much and serve plates that are far too big. At my place, we offer half portions and free boxes for leftovers. Customers love it, and nobody gets scolded.",
+"Mr. Wu, retired farmer: I grew rice for forty years, so I know how much sweat goes into every grain. Many city people have never seen a rice field. A small fee won't hurt anyone, but it might make them think twice before they throw good food away."],
+  tr:[
+"聯合國最近的一份報告指出，2022 年全世界浪費掉的食物超過十億公噸。2021 年，中國通過一項法律，允許餐廳向盤子裡剩下太多食物的客人收費。其他地方的餐廳也應該可以這樣做嗎？以下是讀者的意見。",
+"葛蕾絲，吃到飽餐廳老闆：在我的吃到飽餐廳，很多客人都「眼睛比胃大」。他們把盤子堆得高高的，結果剩下一半。去年我貼了一張告示：每盤沒吃完罰 100 元。浪費少了將近一半，而我幾乎從來沒真的收過這筆錢。光是那張告示就有效了。",
+"湯姆，大學生：我付了錢，食物就是我的。吃飽了就是吃飽了。只為了不被罰錢而硬撐著吃，對健康不好。餐廳應該把份量做小一點，而不是處罰客人。",
+"海倫．朴博士，環境科學家：浪費掉的食物不會就這樣消失。食物在垃圾掩埋場腐爛時會釋放甲烷，這種氣體在二十年間的吸熱能力大約是二氧化碳的 80 倍。人類製造的溫室氣體中，有百分之八到十來自食物浪費。任何能讓食物不進垃圾堆的規定都值得一試。",
+"林太太，三個孩子的媽媽：我最小的兒子四歲。小孩子常常要開始吃了，才知道自己有多餓。難道他每改變一次主意，我就要付一次罰款嗎？全家出去吃飯會變成一場戰爭。",
+"敏俊，來自南韓的上班族：在韓國，我們從 2013 年開始就按重量付廚餘費。大家把剩菜倒進特殊的回收桶，每一公斤都要付錢。1990 年代中期，我們的廚餘只有大約百分之二被回收；現在超過百分之九十。浪費要花錢，大家的習慣就會改變。",
+"安東尼歐主廚，餐廳老闆：罰款把客人當成問題，但真正的問題從廚房就開始了。餐廳煮太多，盤子裡的份量也太大。在我的餐廳，我們提供半份餐點，還有免費的打包盒。客人很喜歡，也沒有人被責罵。",
+"吳先生，退休農夫：我種了四十年的稻米，知道每一粒米要流多少汗。很多都市人從來沒看過稻田。收一點小錢不會傷到誰，但也許能讓他們在丟掉好好的食物之前，多想一下。"],
+  q:[
+   {type:"match",n:1,pts:"3.5 分（每格 0.5 分）",inst:"請根據文章內容，判斷下列每個人對「餐廳向剩食的客人收費」的立場。每個人請選 For（贊成）或 Against（反對）。",
+    letters:"AB",choices:["For","Against"],
+    items:[
+     {name:"Grace",ans:"For",k:"Grace（A）：貼出罰款告示後，浪費少了將近一半，她說 The sign alone does the job。"},
+     {name:"Tom",ans:"Against",k:"Tom（B）：付了錢食物就是他的，硬吃對健康不好，餐廳不該處罰客人。"},
+     {name:"Dr. Helen Park",ans:"For",k:"Dr. Park（C）：食物浪費會製造溫室氣體，她說任何能減少浪費的規定都值得一試。"},
+     {name:"Mrs. Lin",ans:"Against",k:"Mrs. Lin（D）：小孩常常不知道自己多餓，罰款會讓全家吃飯變成戰爭。"},
+     {name:"Min-jun",ans:"For",k:"Min-jun（E）：韓國按重量收廚餘費後，回收率大增。他說 When waste costs money, people change their habits。"},
+     {name:"Chef Antonio",ans:"Against",k:"Chef Antonio（F）：他認為罰款把客人當成問題，真正的問題在廚房煮太多、份量太大。"},
+     {name:"Mr. Wu",ans:"For",k:"Mr. Wu（G）：他說收一點小錢不會傷到誰，還能讓人在丟食物前多想一下。"}],
+    hint:"注意 Min-jun 講的是韓國家庭的廚餘費，不是餐廳，但要看他對「浪費就要付錢」這個想法的態度。"},
+   {type:"fill",n:2,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
+    s:"Tom believes that eating past the point of being full is not {A}, and Mrs. Lin points out that young children often cannot judge their own {B} before a meal begins.",
+    blanks:{A:{ans:["healthy"],src:"health",hint:"看 Tom（B）說的話，硬撐著吃對什麼不好？is not 後面要接形容詞。",k:"Tom（B） is bad for my health。is not 後面要接形容詞，所以把名詞 health 改成形容詞 healthy（健康的）。"},
+            B:{ans:["hunger"],src:"hungry",hint:"看 Mrs. Lin（D）說的話，小孩不知道自己有多「餓」。their own 後面要接名詞。",k:"Mrs. Lin（D） Young children often can't tell how hungry they are。their own 後面要接名詞，所以把形容詞 hungry 改成名詞 hunger（飢餓）。"}}},
+   {type:"fill",n:3,pts:"2 分",inst:"請從 Grace（A）說的話中找出一個<b>片語</b>（phrase），意思符合下面的英文解釋。",
+    s:"{A} = to take more food than you are able to eat",
+    blanks:{A:{ans:["eyes are bigger than their stomachs","eyes are bigger than stomachs","eyes are bigger than their stomach","eyes are bigger than your stomach","your eyes are bigger than your stomach","one's eyes are bigger than one's stomach","eyes bigger than stomach","eyes are bigger than the stomach","customers' eyes are bigger than their stomachs"],src:"-",hint:"Grace（A）的第一句，客人的「眼睛」和「胃」怎麼了？",k:"Grace（A） many customers' eyes are bigger than their stomachs。字面是「眼睛比胃還大」：眼睛看到什麼都想吃，拿的份量卻超過胃裝得下的，意思是「拿太多、吃不完」。中文常說「眼睛比胃大」或「貪多嚼不爛」。"}}},
+   {type:"single",nk:"opinion",hint:"回到 Chef Antonio（F）說的話，他認為真正的問題從哪裡開始？",n:4,pts:"2 分",q:"Why is Chef Antonio against charging diners for leftovers?",
+    opts:["He believes restaurants themselves cause much of the waste.","He thinks a fine would be bad for customers' health.","He worries that young children cannot judge their hunger.","He says customers may do what they like with food they buy."],
+    a:0,why:["對。Chef Antonio（F）：the real problem starts in the kitchen. Restaurants cook too much and serve plates that are far too big。","錯。這是 Tom（B）的理由。","錯。這是 Mrs. Lin（D）的理由。","錯。這是 Tom（B）說的：Once I pay for a meal, the food is mine。"]},
+   {type:"multi",n:5,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
+    opts:["China's 2021 law requires every restaurant to fine wasteful diners.","Grace has rarely needed to collect money from her customers.","Dr. Park says methane traps less heat than carbon dioxide.","In Korea, households pay according to how much food they throw away.","Chef Antonio lets customers take their leftovers home."],
+    a:[1,3,4],why:["錯。第一段：法律是「允許」（allows）餐廳收費，不是規定每家都要罰。","對。Grace（A）：I've hardly ever had to collect the fee。","錯。Dr. Park（C）：甲烷的吸熱能力大約是二氧化碳的 80 倍。","對。Min-jun（E）：按重量付費，每一公斤都要錢。","對。Chef Antonio（F）：提供免費的打包盒（free boxes for leftovers）。"]},
+   {type:"short",n:6,pts:"2 分",inst:"請以英文作答。",q:"Since what year have South Koreans paid for food waste by weight?",
+    check:v=>/2013/.test(v),model:"Since 2013.",hint:"回到 Min-jun（E）說的第一句。",k:"答案在 Min-jun（E）：In Korea, we have paid for food waste by weight since 2013。冷知識：韓國的廚餘桶會用感應卡辨認住戶並自動秤重，回收的廚餘很多被做成動物飼料和肥料。"}
+  ]
+});
+
+SETS.push({
+  title:"Two Fridges Without Electricity",tag:"發明與歷史",img:"",
+  p:[
+"Long before electric refrigerators, people in hot, dry lands found clever ways to keep things cold. Two of the most remarkable are the yakhchal of ancient Persia, in what is now Iran, and the zeer pot of Africa. One is a giant building, and the other fits on a kitchen floor, but both rely on the same simple idea: let nature do the work.",
+"The yakhchal, whose name means \"ice pit\" in Persian, was in use as early as 400 BC. Above the ground stood a cone-shaped dome that could rise more than 18 meters. Below it was a deep pit where ice was stored. The walls were made of a special mortar of sand, clay, egg whites, lime, goat hair, and ash, and at the bottom they could be two meters thick. In winter, workers led water into shallow pools shaded by a tall wall. On cold desert nights, the water froze, and the ice was cut into blocks and carried into the pit. Protected by the thick walls, it could last through the scorching summer, when it was used to chill food and make icy desserts.",
+"The zeer pot is much smaller and far cheaper. It is made of two clay pots, one placed inside the other, with wet sand filling the gap between them. Food goes into the inner pot, and a damp cloth covers the top. As the water in the sand evaporates through the outer pot, it carries heat away and keeps the inside much cooler than the air around it. A zeer pot is a far cry from a modern fridge, yet it works surprisingly well. The idea is ancient, but in the 1990s a Nigerian teacher named Mohammed Bah Abba made it popular again among poor farmers. In his zeer pots, tomatoes stayed fresh for about three weeks instead of two or three days.",
+"The two coolers differ in more than size. A yakhchal needed the work of many people and served a whole town, while one family can make a zeer pot for just a few dollars. The yakhchal stored real ice. The zeer pot cannot freeze anything, but it never needs ice in the first place, only a refill of water once or twice a day. The zeer pot also changed lives in an unexpected way. Many girls who once had to sell their family's vegetables at the market every day, before the vegetables spoiled, were finally able to go to school."],
+  tr:[
+"早在電冰箱出現之前，住在炎熱乾燥地區的人們就想出了聰明的方法讓東西保持冰涼。其中最了不起的兩個，是古波斯（今天的伊朗）的「亞赫恰爾」冰窖，和非洲的「齊爾陶罐」。一個是巨大的建築，另一個放在廚房地上就行，但兩者都靠同一個簡單的想法：讓大自然來做工。",
+"亞赫恰爾在波斯語裡的意思是「冰坑」，早在西元前 400 年就已經在使用。地面上是一座圓錐形的圓頂，高度可以超過 18 公尺；下面是一個儲冰的深坑。牆壁用一種特殊的灰泥砌成，材料有沙、黏土、蛋白、石灰、山羊毛和灰燼，牆底的厚度可達兩公尺。冬天時，工人把水引進一座高牆遮蔭下的淺水池。在寒冷的沙漠夜晚，水結成冰，再被切成冰塊搬進坑裡。有厚牆保護，冰可以撐過炎熱的夏天，用來冰鎮食物、做冰涼的甜點。",
+"齊爾陶罐小得多，也便宜得多。它由兩個陶罐組成，一個放在另一個裡面，中間的空隙填滿濕沙。食物放進內罐，上面蓋一塊濕布。沙裡的水分透過外罐蒸發時，會把熱帶走，讓罐子裡比周圍的空氣涼爽許多。齊爾陶罐和現代冰箱差得很遠，效果卻出奇地好。這個點子很古老，但在 1990 年代，一位名叫穆罕默德．巴．阿巴的奈及利亞老師讓它在貧窮的農民之間重新流行起來。在他的陶罐裡，番茄可以保鮮大約三週，而不是兩三天。",
+"這兩種冷藏器的差別不只是大小。亞赫恰爾需要很多人一起出力，供應整座城鎮；而一個家庭只要花幾塊美元就能做出一個齊爾陶罐。亞赫恰爾存放的是真正的冰；齊爾陶罐什麼都沒辦法冷凍，但它根本不需要冰，只要一天補一兩次水。齊爾陶罐還以意想不到的方式改變了人們的生活：很多女孩以前每天都得趁蔬菜壞掉之前到市場上賣掉家裡的菜，現在終於可以去上學了。"],
+  q:[
+   {type:"fill",n:1,pts:"3 分",inst:"請根據文章內容，從文章中找出最適當的單詞（word）填入表格的空格 (A)、(B)、(C)，每格一個字，使表格內容正確。",
+    table:{head:["","Yakhchal","Zeer pot"],rows:[["Size","a dome over 18 meters high","fits on a kitchen floor"],["How it gets cold","water freezes on cold winter {A}","water in the sand {B}"],["Who it serves","a whole {C}","one family"]]},
+    blanks:{A:{ans:["nights"],src:"-",hint:"看第 2 段，水在什麼時候結冰？On cold desert ___。",k:"第 2 段 On cold desert nights, the water froze。"},
+            B:{ans:["evaporates"],src:"-",hint:"看第 3 段，沙裡的水分怎麼了，才把熱帶走？主詞 water 是單數。",k:"第 3 段 As the water in the sand evaporates through the outer pot。主詞 water 是不可數名詞，動詞要加 s：evaporates（蒸發）。"},
+            C:{ans:["town"],src:"-",hint:"看第 4 段，亞赫恰爾供應給多少人用？a whole ___。",k:"第 4 段 A yakhchal needed the work of many people and served a whole town。"}}},
+   {type:"fill",n:2,pts:"2 分",inst:"請從文章中找出最適當的單詞（word）填入空格，並視語法需要作適當的字形變化（詞類變化），使句子合乎文法且語意完整。",
+    s:"The {A} of the yakhchal's walls helped the ice survive the summer, and Abba helped the zeer pot regain its {B} among poor farmers.",
+    blanks:{A:{ans:["thickness"],src:"thick",hint:"看第 2 段，冰能撐過夏天，是因為牆很「厚」。The 後面要接名詞。",k:"第 2 段 Protected by the thick walls。The ___ of 中間要接名詞，所以把形容詞 thick 改成名詞 thickness（厚度）。"},
+            B:{ans:["popularity"],src:"popular",hint:"看第 3 段，阿巴讓齊爾陶罐重新「流行」起來。its 後面要接名詞。",k:"第 3 段 made it popular again among poor farmers。its 後面要接名詞，所以把形容詞 popular 改成名詞 popularity（受歡迎、流行）。"}}},
+   {type:"fill",n:3,pts:"2 分",inst:"請從文章中找出符合下面英文解釋的單詞 (A)（第 2 段）和片語 (B)（第 3 段）。",
+    s:"{A} = extremely hot　　{B} = very different from",
+    blanks:{A:{ans:["scorching"],src:"-",hint:"第 2 段最後一句，冰撐過了什麼樣的夏天？",k:"第 2 段 it could last through the scorching summer。scorching 是「酷熱的、熱到像要燒焦」，比 hot 強烈很多，例如 a scorching day（大熱天）。"},
+            B:{ans:["a far cry from","far cry from","is a far cry from"],src:"-",hint:"第 3 段，齊爾陶罐跟現代冰箱比起來怎麼樣？找一個有 cry 的片語。",k:"第 3 段 A zeer pot is a far cry from a modern fridge。字面是「遠處傳來的一聲叫喊」，引申為「和……相差很遠、完全不同」，跟哭沒有關係。例：The movie was a far cry from the book.（電影和原著差很多。）"}}},
+   {type:"single",nk:"opinion",hint:"回到第 2 段最後一句，看冰是被什麼保護的。",n:4,pts:"2 分",q:"Why could the ice in a yakhchal last through the summer?",
+    opts:["Its thick walls kept the summer heat out.","Workers added new ice to it every night.","Wet sand around the pit kept the ice cool.","Summer nights in the desert were cold enough to freeze water."],
+    a:0,why:["對。第 2 段：Protected by the thick walls, it could last through the scorching summer。","錯。冰是冬天做好、搬進坑裡存放的，文章沒有說每晚補冰。","錯。濕沙是齊爾陶罐（第 3 段）的原理，跟亞赫恰爾無關。","錯。文章說的是冬天（In winter）的寒冷夜晚讓水結冰，不是夏天。"]},
+   {type:"multi",n:5,pts:"4 分",q:"According to the passage, which of the following statements are true? (多選)",
+    opts:["The word \"yakhchal\" means \"ice pit\" in Persian.","A zeer pot can turn water into ice on hot days.","Food is kept in the inner pot of a zeer.","Building a yakhchal required the work of many people.","Mohammed Bah Abba invented the zeer pot in the 1990s."],
+    a:[0,2,3],why:["對。第 2 段：whose name means \"ice pit\" in Persian。","錯。第 4 段：The zeer pot cannot freeze anything。","對。第 3 段：Food goes into the inner pot。","對。第 4 段：A yakhchal needed the work of many people。","錯。第 3 段：The idea is ancient，阿巴是讓它「重新流行」（made it popular again），不是發明者。"]},
+   {type:"short",n:6,pts:"2 分",inst:"請以英文作答。",q:"How long did tomatoes stay fresh in Abba's zeer pots?",
+    check:v=>/(three|3)\s*weeks?/.test(v),model:"About three weeks.",hint:"回到第 3 段最後一句。",k:"答案在第 3 段：tomatoes stayed fresh for about three weeks instead of two or three days。冷知識：阿巴因為推廣齊爾陶罐，在 2000 年獲得勞力士雄才偉略大獎（Rolex Award for Enterprise）。"}
+  ]
+});
+
 /* 每種題型旁邊的解題便利貼 */
 const NOTES={
  fill:{t:"📝 填充題怎麼解？",s:[
@@ -1430,7 +1518,8 @@ function build(){
     const fbw=()=>el.querySelector(".fbw");
     const end=f=>{over=true;el.querySelector("[data-c]").hidden=true;el.querySelector("[data-s]").hidden=true;finish(f)};
     if(q.type==="fill"){
-      qm.innerHTML=head+`<p class="en">${esc(q.s).replace(/\{(\w)\}/g,(m,k)=>`<b>(${k})</b> <input class="in" data-k="${k}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="空格 ${k}">`)}</p>`+btns;
+      const fi=t=>esc(t).replace(/\{(\w)\}/g,(m,k)=>`<b>(${k})</b> <input class="in" data-k="${k}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="空格 ${k}">`);
+      qm.innerHTML=head+(q.table?`<div style="overflow-x:auto"><table class="tb"><thead><tr>${q.table.head.map(h=>`<th>${esc(h)}</th>`).join("")}</tr></thead><tbody>${q.table.rows.map(r=>`<tr>${r.map((c,j)=>j?`<td>${fi(c)}</td>`:`<th>${esc(c)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`:`<p class="en">${fi(q.s)}</p>`)+btns;
       const run=show=>{let out="";if(!show)tries++;
         el.querySelectorAll(".in").forEach(inp=>{const B=q.blanks[inp.dataset.k];if(inp.classList.contains("ok"))return;const v=norm(inp.value);
           if(show){inp.value=B.ans[0];inp.classList.remove("bad");inp.classList.add("ok");inp.disabled=true;out+=`<div class="fb good"><b class="t">(${inp.dataset.k}) ${B.ans[0]}</b>${B.k}</div>`;return}
