@@ -266,7 +266,7 @@ const QUIZ = [
 
 const META = {
  id:"andes", title:"From Circuits to Creeks: The Man Behind Her Name Is Andes-Amazon", category:"好書介紹",
- dek:"台大電機系畢業，卻選擇住在台東溪邊種菜抓魚。楊理博把八個月的南美之旅寫成《她的名字叫安地斯．亞馬遜》，節目播出後，圖書館的預約排到一年以後。",
+ dek:"台大電機系畢業的楊理博，選擇追自己的夢：在台東溪邊種菜抓魚，過自己想要的生活。楊理博把八個月的南美之旅寫成《她的名字叫安地斯．亞馬遜》，節目播出後，圖書館的預約排到一年以後。",
  date:"2026/12/10",
  hero:`<img class="photo" src="https://images.unsplash.com/photo-1718120068984-4a2baf09acb0?auto=format&fit=crop&w=1600&q=70" data-local="andes-hero.jpg" alt="A green valley surrounded by the mountains of the Andes in Peru" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.dataset.local}else{this.remove()}">
 <svg viewBox="0 0 800 420" aria-hidden="true"><rect width="800" height="420" fill="#E3ECE4"/><path d="M0 250 C120 160 200 190 300 120 C380 70 460 150 540 110 C640 60 720 140 800 120 V420 H0Z" fill="#9BB58A"/><path d="M0 330 C180 300 360 340 520 310 S720 300 800 320 V420 H0Z" fill="#6F9160"/><path d="M0 372 C160 360 320 384 480 368 S700 360 800 372" fill="none" stroke="#5B9BC8" stroke-width="8" stroke-linecap="round"/></svg>
