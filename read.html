@@ -432,18 +432,39 @@ function loadVoices(){ try{
 if("speechSynthesis" in window){ loadVoices(); speechSynthesis.onvoiceschanged=loadVoices; setTimeout(loadVoices,800); }
 document.addEventListener("change",e=>{ if(e.target.id!=="voiceSel") return; voiceOK=false; voice=e.target.value?(VOICES.find(v=>v.name===e.target.value)||null):null; try{ voice?localStorage.setItem("wg-voice",voice.name):localStorage.removeItem("wg-voice"); }catch(_){} stopAll(); speak("Hi! This is how I sound."); });
 let voiceOK=false;
-function speak(t,end,plain){ if(!("speechSynthesis" in window)){ end&&end(); return; }
+/* 從脆、IG、LINE、Facebook 點連結進來時，App 內建瀏覽器常常沒有語音功能 → 跳出提示 */
+const IN_APP=/Barcelona|Threads|Instagram|FBAN|FBAV|FB_IAB|Line\/|Messenger|MicroMessenger/i.test(navigator.userAgent);
+let ttsEver=false, ttsHelpShown=false;
+function ttsHelp(){ if(document.getElementById("ttsHelp")) return; stopAll();
+  const app=/Barcelona|Threads/i.test(navigator.userAgent)?"脆":/Instagram/i.test(navigator.userAgent)?"IG":/Line\//i.test(navigator.userAgent)?"LINE":/FBAN|FBAV|FB_IAB|Messenger/i.test(navigator.userAgent)?"Facebook":"這個 App";
+  const d=document.createElement("div"); d.id="ttsHelp";
+  d.style.cssText="position:fixed;inset:0;background:rgba(26,34,56,.55);z-index:9999;display:flex;align-items:center;justify-content:center;padding:20px";
+  d.innerHTML='<div style="background:#fffdf5;border-radius:16px;max-width:360px;width:100%;padding:22px 20px;box-shadow:0 10px 30px rgba(0,0,0,.25);font-size:16px;line-height:1.7;color:#1A2238">'
+   +'<div style="font-size:20px;font-weight:700;margin-bottom:8px">🔇 這裡聽不到朗讀</div>'
+   +(IN_APP?'你現在是在<b>'+app+'</b>裡面開這個網頁，它的內建瀏覽器沒有朗讀功能。<br><br>請點畫面<b>右上角「⋯」</b>，選<b>「在瀏覽器中開啟」</b>（Chrome 或 Safari），就能聽朗讀了。'
+           :'這個瀏覽器沒有朗讀功能。請改用 <b>Chrome</b>、<b>Safari</b> 或 <b>Edge</b> 開啟這個網頁。')
+   +'<div style="display:flex;gap:8px;margin-top:16px"><button id="thCopy" style="flex:1;padding:10px;border-radius:10px;border:0;background:#1A2238;color:#fff;font-size:15px">📋 複製網址</button><button id="thClose" style="flex:1;padding:10px;border-radius:10px;border:1px solid #1A2238;background:#fff;color:#1A2238;font-size:15px">知道了</button></div></div>';
+  document.body.appendChild(d);
+  d.querySelector("#thClose").onclick=()=>d.remove();
+  d.onclick=e=>{ if(e.target===d) d.remove(); };
+  d.querySelector("#thCopy").onclick=e=>{ const b=e.target, url=location.href;
+    const ok=()=>{ b.textContent="✓ 已複製，貼到瀏覽器開啟"; };
+    try{ navigator.clipboard.writeText(url).then(ok,()=>{ prompt("長按複製這個網址：",url); }); }catch(_){ prompt("長按複製這個網址：",url); } };
+}
+function speak(t,end,plain){ if(!("speechSynthesis" in window)){ ttsHelp(); end&&end(); return; }
   const u=new SpeechSynthesisUtterance(t); u.lang="en-US"; u.rate=+$("#rate").value;
   const useV = voice && !plain;
   if(useV){ u.voice=voice; u.lang=voice.lang.replace("_","-"); }
   let started=false, done=false;
-  u.onstart=()=>{ started=true; if(useV) voiceOK=true; };
+  u.onstart=()=>{ started=true; ttsEver=true; if(useV) voiceOK=true; };
   u.onend=()=>{ if(done) return; done=true; end&&end(); };
   u.onerror=e=>{ if(done) return;
     if(useV && !started && e.error!=="interrupted" && e.error!=="canceled"){ done=true; badVoice(); speak(t,end,true); return; }
     done=true; end&&end(); };
   try{ speechSynthesis.resume(); }catch(e){}
   speechSynthesis.speak(u);
+  // App 內建瀏覽器：有語音功能但念不出來 → 2.5 秒後跳提示
+  if(IN_APP && !ttsEver) setTimeout(()=>{ if(!started && !ttsEver) ttsHelp(); },2500);
   // 保險：選到的聲音 1.2 秒內沒開始念，就改用裝置預設聲音
   if(useV && !voiceOK) setTimeout(()=>{ if(!started && !done){ done=true; try{speechSynthesis.cancel();}catch(e){} badVoice(); speak(t,end,true); } },1200);
 }
@@ -453,6 +474,7 @@ function stopAll(){ stopFlag=true; playing=false; try{speechSynthesis.cancel();}
 function setListenUI(){ $("#listenBig").classList.toggle("playing",playing); $("#listenBig span").textContent=playing?"停止朗讀":"朗讀全文"; $("#tListen").classList.toggle("on",playing); }
 function playAll(){
   if(playing){ stopAll(); return; }
+  if(!("speechSynthesis" in window)){ ttsHelp(); return; }
   stopAll(); stopFlag=false; playing=true; setListenUI(); hideSheet();
   const L=LEVELS[level]; let i=0;
   const next=()=>{ document.querySelectorAll(".s.reading").forEach(e=>e.classList.remove("reading"));
