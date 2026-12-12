@@ -103,6 +103,7 @@ section{padding:68px 0}
 .card{background:var(--white);border-radius:18px;overflow:hidden;border:1px solid var(--mist);text-decoration:none;display:flex;flex-direction:column;transition:transform .15s,box-shadow .15s;position:relative}
 .card:hover{transform:translateY(-4px);box-shadow:0 18px 30px -18px rgba(26,34,56,.4)}
 .card svg{display:block;width:100%;height:auto}
+.pcred{font-size:11px;color:#8a93a8;margin-top:4px}
 .card .body{padding:14px 18px 18px;flex:1;display:flex;flex-direction:column}
 .cat{font-size:13px;font-weight:700;color:var(--sheet-red)}
 .card h3{font-family:"Bricolage Grotesque";font-size:21px;line-height:1.2;margin:2px 0 4px;font-weight:800}
@@ -290,6 +291,8 @@ setTimeout(()=>logUse("open","閱讀館","文章列表"),1500);
 (function(){
   var A=window.ARTICLES||[], C=window.CATS||[];
   var fb="if(!this.dataset.t){this.dataset.t=1;this.src=this.dataset.local}else{this.remove()}";
+  /* photo 可以是 Unsplash 照片代碼，也可以是完整網址（例如 Wikimedia Commons 的 CC 授權照片）；photoFull＝縮圖載入失敗時改用的原圖網址 */
+  function phSrc(p,w){return /^https?:/.test(p)?p:'https://images.unsplash.com/'+p+'?auto=format&fit=crop&w='+w+'&q=70';}
   function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
   document.getElementById('artCount').textContent=A.length;
   var used={}; A.forEach(function(a){used[a.cat]=1;});
@@ -303,9 +306,10 @@ setTimeout(()=>logUse("open","閱讀館","文章列表"),1500);
   var F=window.FEATURED&&A.some(function(a){return a.id===window.FEATURED;})?window.FEATURED:((A.filter(function(a){return dt(a.date)===latest;})[0]||A[0]||{}).id);
   (function(){var f=A.filter(function(a){return a.id===F;})[0]; if(!f) return; var $=function(i){return document.getElementById(i);};
     document.querySelectorAll('.go-feature').forEach(function(el){el.href='read.html#'+f.id;});
-    var im=$('fImg'); if(f.photo&&im){im.dataset.t=''; im.dataset.local=f.id+'-hero.jpg'; im.src='https://images.unsplash.com/'+f.photo+'?auto=format&fit=crop&w=1600&q=70';}
+    var im=$('fImg'); if(f.photo&&!im&&$('fcard')){ im=document.createElement('img'); im.className='cover-photo'; im.id='fImg'; im.alt=''; im.setAttribute('onerror',fb); $('fcard').insertBefore(im,$('fcard').firstChild); }
+    if(f.photo&&im){im.dataset.t=''; im.dataset.local=f.photoFull||(f.id+'-hero.jpg'); im.src=phSrc(f.photo,1600); if(f.svg){ var t2=document.createElement('div'); t2.innerHTML=f.svg; var s2=t2.querySelector('svg'); if(s2){ s2.setAttribute('class','cover'); im.after(s2); } } }
     else if(!f.photo){ /* 主打文章沒有照片時，改用它的插圖，避免留著預設的照片 */ var tmp=document.createElement('div'); tmp.innerHTML=f.svg||fallbackSvg(f); var sv=tmp.querySelector('svg'), fc=$('fcard'); if(sv&&fc){ sv.setAttribute('class','cover'); if(im&&im.parentNode) im.parentNode.replaceChild(sv,im); else fc.insertBefore(sv,fc.firstChild); } }
-    $('fKick').textContent='今日主打・'+f.catName; $('fHook').textContent=f.hook||f.title; $('fEn').textContent=f.hook?f.title:''; $('fBlurb').textContent=f.blurb;
+    $('fKick').textContent='今日主打・'+f.catName; $('fHook').textContent=f.hook||f.title; $('fEn').textContent=f.hook?f.title:''; $('fBlurb').textContent=f.blurb; if(f.photoCredit){var pc=document.createElement('div'); pc.className='pcred'; pc.textContent=f.photoCredit; $('fBlurb').after(pc);}
     var sc=document.createElement('script'); sc.src='a-'+f.id+'.js'; sc.onload=function(){try{var R=window.ARTICLE, k=R.KEY.flat().filter(function(w){return R.GLOSS[w];})[0];
       if(k) $('fSticker').innerHTML='<b class="en"></b>　'+R.GLOSS[k][0]+' '+R.GLOSS[k][1], $('fSticker').querySelector('b').textContent=k;}catch(e){}}; document.body.appendChild(sc);
   })();
@@ -317,9 +321,9 @@ setTimeout(()=>logUse("open","閱讀館","文章列表"),1500);
     return b.length?'<div class="badges">'+b.join('')+'</div>':'';}
   document.getElementById('grid').innerHTML=A.map(function(a){
     return '<a class="card'+(a.id===F?' big':'')+'" data-c="'+a.cat+'" href="read.html#'+a.id+'">'+badges(a)+
-      (a.photo?'<img class="cover-photo" src="https://images.unsplash.com/'+a.photo+'?auto=format&fit=crop&w=800&q=70" data-local="'+a.id+'-hero.jpg" alt="" onerror="'+fb+'">':'')+
+      (a.photo?'<img class="cover-photo" src="'+phSrc(a.photo,800)+'" data-local="'+(a.photoFull||(a.id+'-hero.jpg'))+'" alt="" onerror="'+fb+'">':'')+
       (a.svg||fallbackSvg(a))+
-      '<div class="body"><div class="cat">'+esc(a.catName)+'</div><h3 class="hook">'+esc(a.hook||a.title)+'</h3>'+(a.hook?'<div class="en-t" lang="en">'+esc(a.title)+'</div>':'')+'<p>'+esc(a.blurb)+'</p>'+
+      '<div class="body"><div class="cat">'+esc(a.catName)+'</div><h3 class="hook">'+esc(a.hook||a.title)+'</h3>'+(a.hook?'<div class="en-t" lang="en">'+esc(a.title)+'</div>':'')+'<p>'+esc(a.blurb)+'</p>'+(a.photoCredit?'<div class="pcred">'+esc(a.photoCredit)+'</div>':'')+
       '<div class="meta"><span class="lv lv1">L1</span><span class="lv lv2">L2</span><span class="lv lv3">L3</span>'+(a.words?'<span class="wpill" title="大考中心 7000 單字表第 3–6 級">學測中高級字 '+a.words+'</span>':'')+'</div></div></a>';
   }).join('');
   document.querySelectorAll('#filters button').forEach(function(b){b.onclick=function(){
