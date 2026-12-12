@@ -304,6 +304,7 @@ setTimeout(()=>logUse("open","閱讀館","文章列表"),1500);
   (function(){var f=A.filter(function(a){return a.id===F;})[0]; if(!f) return; var $=function(i){return document.getElementById(i);};
     document.querySelectorAll('.go-feature').forEach(function(el){el.href='read.html#'+f.id;});
     var im=$('fImg'); if(f.photo&&im){im.dataset.t=''; im.dataset.local=f.id+'-hero.jpg'; im.src='https://images.unsplash.com/'+f.photo+'?auto=format&fit=crop&w=1600&q=70';}
+    else if(!f.photo){ /* 主打文章沒有照片時，改用它的插圖，避免留著預設的照片 */ var tmp=document.createElement('div'); tmp.innerHTML=f.svg||fallbackSvg(f); var sv=tmp.querySelector('svg'), fc=$('fcard'); if(sv&&fc){ sv.setAttribute('class','cover'); if(im&&im.parentNode) im.parentNode.replaceChild(sv,im); else fc.insertBefore(sv,fc.firstChild); } }
     $('fKick').textContent='今日主打・'+f.catName; $('fHook').textContent=f.hook||f.title; $('fEn').textContent=f.hook?f.title:''; $('fBlurb').textContent=f.blurb;
     var sc=document.createElement('script'); sc.src='a-'+f.id+'.js'; sc.onload=function(){try{var R=window.ARTICLE, k=R.KEY.flat().filter(function(w){return R.GLOSS[w];})[0];
       if(k) $('fSticker').innerHTML='<b class="en"></b>　'+R.GLOSS[k][0]+' '+R.GLOSS[k][1], $('fSticker').querySelector('b').textContent=k;}catch(e){}}; document.body.appendChild(sc);
