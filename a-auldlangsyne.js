@@ -264,7 +264,7 @@ const QUIZ = [
 const PH="photo-1796117465602-94f15a943351";
 const META = {
  id:"auldlangsyne", title:"Goodbye, 2026: The Song We Sing at Midnight", category:"文化節慶",
- dek:"再見了，2026！跨年倒數完，全世界都在唱的那首歌叫〈Auld Lang Syne〉。你一定聽過，因為它就是畢業典禮上的〈驪歌〉。奇怪的是，會唱的人很多，知道它在說什麼的人卻很少。原來，它唱的是兩個老朋友的重逢。",
+ dek:"再見了，2026！跨年倒數完，全世界都在唱的那首歌叫〈Auld Lang Syne〉。它的旋律你一定聽過。奇怪的是，會唱的人很多，知道它在說什麼的人卻很少。原來，它唱的是兩個老朋友的重逢。",
  date:"2026/12/31",
  hero:`<img class="photo" src="https://images.unsplash.com/${PH}?auto=format&fit=crop&crop=bottom&w=1600&h=900&q=75" data-local="https://images.unsplash.com/${PH}?w=1200" alt="The words THANK YOU 2026 written in the sand as the waves come in" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.dataset.local}else{this.remove()}">
 <svg viewBox="0 0 800 420" aria-hidden="true"><rect width="800" height="420" fill="#D9C7B2"/><path d="M0 0 H800 V170 C690 196 560 160 430 184 S150 170 0 192Z" fill="#8FC1CE"/><path d="M0 176 C150 154 300 184 430 168 S690 180 800 154 V172 C690 198 560 162 430 186 S150 172 0 194Z" fill="#fff"/><text x="400" y="325" text-anchor="middle" font-size="92" font-weight="700" fill="#8A7460" font-family="'Bricolage Grotesque',sans-serif">2026</text></svg>
