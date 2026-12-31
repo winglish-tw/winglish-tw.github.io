@@ -150,10 +150,25 @@ const USAGE = {
   "versatility": ["great versatility · the versatility of … · show versatility", "Cooks love tofu for its versatility.", "廚師喜歡豆腐，因為它百搭。"]
 };
 
-const V=(a,b,c)=>`<div style="padding:9px 0;border-top:1px dashed #C9BFA3"><div lang="sco" style="font-weight:700;color:#1A2238">${a}</div><div lang="en" style="color:#3F6E8C;font-size:.92em">${b}</div><div style="color:#4A536B;font-size:.86em">${c}</div></div>`;
+/* 歌曲播放：兩個錄音都是公有領域（Wikimedia Commons）。開始放歌時會停掉朗讀和另一個錄音；放 1910 年的歌聲時，歌詞會跟著亮 */
+const WM="https://upload.wikimedia.org/wikipedia/commons/";
+const SONG={
+ stanley:[WM+"transcoded/e/e3/Auld_Lang_Syne.ogg/Auld_Lang_Syne.ogg.mp3",WM+"e/e3/Auld_Lang_Syne.ogg"],
+ marine:[WM+"4/46/%22Auld_Lang_Syne%22_performed_by_the_United_States_Marine_Band.mp3"]
+};
+const LINES=[13,20.1,24.6,32.1,38.1,45.1,51.1,57.1,64];
+window.alsPlay=function(a){ const b=document.getElementById("listenBig"); if(b&&b.classList.contains("playing")) b.click(); try{speechSynthesis.cancel();}catch(e){}
+  document.querySelectorAll("audio.als").forEach(x=>{ if(x!==a) x.pause(); }); };
+window.alsTime=function(a){ const t=a.ended||a.paused?-1:a.currentTime; document.querySelectorAll(".als-line").forEach((el,i)=>{ el.style.background=t>=LINES[i]&&t<LINES[i+1]?"#FFE98A":""; }); };
+window.alsErr=function(s){ const p=s.closest(".als-box").querySelector(".als-err"); if(p) p.style.display="block"; };
+if(typeof document!=="undefined"&&!window.alsBound){ window.alsBound=1; document.addEventListener("click",e=>{ if(e.target.closest("#listenBig,#tListen,#sPlay,#wSpk,.spk,.spk2,.w")) document.querySelectorAll("audio.als").forEach(x=>x.pause()); },true); }
+const AU=(k,page)=>`<div class="als-box"><audio class="als" controls preload="none" style="display:block;width:100%;height:44px" onplay="alsPlay(this)"${k==="stanley"?' ontimeupdate="alsTime(this)" onpause="alsTime(this)" onended="alsTime(this)"':""}>${SONG[k].map((u,i,l)=>`<source src="${u}" type="${/ogg$/.test(u)?"audio/ogg":"audio/mpeg"}"${i===l.length-1?' onerror="alsErr(this)"':""}>`).join("")}</audio><div class="als-err" style="display:none;font-size:14px;color:#B3372E">這裡暫時播不出來，請<a href="${page}" target="_blank" rel="noopener">點這裡聽</a>。</div></div>`;
+const P1="https://commons.wikimedia.org/wiki/File:Auld_Lang_Syne.ogg", P2="https://commons.wikimedia.org/wiki/File:%22Auld_Lang_Syne%22_performed_by_the_United_States_Marine_Band.mp3";
+const V=(a,b,c)=>`<div class="als-line" style="padding:9px 6px;margin:0 -6px;transition:background .3s;border-top:1px dashed #C9BFA3"><div lang="sco" style="font-weight:700;color:#1A2238">${a}</div><div lang="en" style="color:#3F6E8C;font-size:.92em">${b}</div><div style="color:#4A536B;font-size:.86em">${c}</div></div>`;
 const FIGS = {
   verse:{svg:`<div style="background:#FFFBEE;border:1px solid #E4D9B8;border-radius:8px;padding:16px 18px;font-size:17px;line-height:1.55">
 <div style="font-weight:700;color:#1A2238;padding-bottom:8px">The First Verse and the Chorus<div style="font-weight:400;font-size:.8em;color:#4A536B">第一段與副歌（粗體是蘇格蘭語原文，藍字是現代英文）</div></div>
+<div style="font-size:14px;color:#4A536B;padding-bottom:6px">🎤 按播放，唱到哪一句就亮哪一句（前奏約 13 秒）。歌手有幾個字唱得跟原文不同，例如 my jo 唱成 my dear。</div>${AU("stanley",P1)}<div style="height:10px"></div>
 ${V("Should auld acquaintance be forgot,","Should old friends be forgotten,","老朋友怎麼能忘記，")}
 ${V("And never brought to mind?","And never remembered?","再也不想起？")}
 ${V("Should auld acquaintance be forgot,","Should old friends be forgotten,","老朋友怎麼能忘記，")}
@@ -253,7 +268,12 @@ const META = {
  date:"2026/12/31",
  hero:`<img class="photo" src="https://images.unsplash.com/${PH}?auto=format&fit=crop&crop=bottom&w=1600&h=900&q=75" data-local="https://images.unsplash.com/${PH}?w=1200" alt="The words THANK YOU 2026 written in the sand as the waves come in" onerror="if(!this.dataset.t){this.dataset.t=1;this.src=this.dataset.local}else{this.remove()}">
 <svg viewBox="0 0 800 420" aria-hidden="true"><rect width="800" height="420" fill="#D9C7B2"/><path d="M0 0 H800 V170 C690 196 560 160 430 184 S150 170 0 192Z" fill="#8FC1CE"/><path d="M0 176 C150 154 300 184 430 168 S690 180 800 154 V172 C690 198 560 162 430 186 S150 172 0 194Z" fill="#fff"/><text x="400" y="325" text-anchor="middle" font-size="92" font-weight="700" fill="#8A7460" font-family="'Bricolage Grotesque',sans-serif">2026</text></svg>
-<figcaption>寫在沙灘上的「謝謝你，2026」。海浪一來，這一年就輕輕道別了。<span class="credit">Photo: <a href="https://unsplash.com/photos/thank-you-2026-written-in-sand-MTAQzdBxvrw" target="_blank" rel="noopener">White Wings / Unsplash</a></span></figcaption>`,
+<figcaption>寫在沙灘上的「謝謝你，2026」。海浪一來，這一年就輕輕道別了。<span class="credit">Photo: <a href="https://unsplash.com/photos/thank-you-2026-written-in-sand-MTAQzdBxvrw" target="_blank" rel="noopener">White Wings / Unsplash</a></span></figcaption>
+<div style="background:#FFFBEE;border:1px solid #E4D9B8;border-radius:10px;padding:14px 16px;margin-top:14px;color:#1A2238;font-size:16px;line-height:1.5">
+<div style="font-weight:700;font-size:18px;margin-bottom:10px">🎵 先聽聽這首歌</div>
+<div style="margin-bottom:4px"><b>樂團演奏</b>：現代錄音，先聽熟旋律</div>${AU("marine",P2)}
+<div style="margin:12px 0 4px"><b>有人唱的版本</b>：1910 年的老唱片，歌手 Frank C. Stanley</div>${AU("stanley",P1)}
+<div style="font-size:12.5px;color:#6B7285;margin-top:8px">錄音：<a href="${P2}" target="_blank" rel="noopener">U.S. Marine Band</a>、<a href="${P1}" target="_blank" rel="noopener">Frank C. Stanley (1910)</a>／Wikimedia Commons，公有領域</div></div>`,
  fact:"唱這首歌時，手什麼時候要交叉？很多人一開始就交叉，但蘇格蘭的傳統是：先手牽手圍成一圈，唱到最後一段才把雙臂交叉，再牽住左右兩邊的人。2000 年跨年時，英國女王伊莉莎白二世照著蘇格蘭傳統做，結果還被一些媒體批評，其實女王才是對的！",
  next:{title:"Santa Has an Address", href:"read.html#santavillage"}
 };
